@@ -4,129 +4,334 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="description" content="NEXORA WEB STUDIO creates modern, responsive and professional websites for businesses worldwide.">
+<meta name="theme-color" content="#090a20">
 <title>NEXORA WEB STUDIO | Professional Website Development</title>
 
 <style>
 *{margin:0;padding:0;box-sizing:border-box}
+
 :root{
---bg:#090a20;--card:#151532;--purple:#914dff;
---light:#c69aff;--white:#fff;--muted:#aaa9c5;
+--bg:#090a20;
+--card:#151532;
+--purple:#914dff;
+--light:#c69aff;
+--white:#fff;
+--muted:#aaa9c5;
 --border:rgba(255,255,255,.10)
 }
-html{scroll-behavior:smooth;scroll-padding-top:85px}
-body{font-family:Arial,sans-serif;background:var(--bg);color:var(--white);line-height:1.6}
+
+html{
+scroll-behavior:smooth;
+scroll-padding-top:85px;
+overflow-x:clip
+}
+
+body{
+width:100%;
+max-width:100%;
+overflow-x:hidden;
+font-family:Arial,sans-serif;
+background:var(--bg);
+color:var(--white);
+line-height:1.6
+}
+
+img{max-width:100%;height:auto}
 a{text-decoration:none;color:inherit}
-.container{width:90%;max-width:1150px;margin:auto}
-section{padding:85px 0}
+button,input,textarea,select{font:inherit}
+.container{width:90%;max-width:1150px;margin:0 auto;min-width:0}
+section{padding:85px 0;min-width:0}
 .section-heading{text-align:center;margin-bottom:45px}
 .section-heading h2{font-size:36px;margin-bottom:12px}
 .section-heading p{color:var(--muted)}
 .highlight{color:var(--light)}
+
 .primary-btn{
-display:inline-block;padding:13px 23px;border-radius:9px;
+display:inline-block;
+padding:13px 23px;
+border-radius:9px;
 background:linear-gradient(135deg,#a45aff,#6134ed);
-color:white;font-weight:bold;font-size:13px;border:0;
-cursor:pointer;transition:.3s
+color:white;
+font-weight:bold;
+font-size:13px;
+border:0;
+cursor:pointer;
+transition:.3s;
+text-align:center
 }
-.primary-btn:hover{transform:translateY(-3px);box-shadow:0 10px 30px rgba(120,60,255,.3)}
-header{background:rgba(9,10,32,.97);border-bottom:1px solid var(--border);position:sticky;top:0;z-index:100}
-.navbar{min-height:78px;display:flex;justify-content:space-between;align-items:center;position:relative;gap:15px}
-.logo{font-size:21px;font-weight:900;letter-spacing:1px;white-space:nowrap}
+.primary-btn:hover{
+transform:translateY(-3px);
+box-shadow:0 10px 30px rgba(120,60,255,.3)
+}
+
+header{
+background:rgba(9,10,32,.97);
+border-bottom:1px solid var(--border);
+position:sticky;
+top:0;
+z-index:100
+}
+
+.navbar{
+min-height:78px;
+display:flex;
+justify-content:space-between;
+align-items:center;
+position:relative;
+gap:15px;
+min-width:0
+}
+
+.logo{
+font-size:21px;
+font-weight:900;
+letter-spacing:1px;
+white-space:nowrap;
+flex-shrink:0
+}
 .logo span{color:var(--light)}
-.nav-links{display:flex;align-items:center;gap:25px;list-style:none}
+
+.nav-links{
+display:flex;
+align-items:center;
+gap:25px;
+list-style:none;
+min-width:0
+}
 .nav-links a{color:#ddd9ef;font-size:13px}
 .nav-links a:hover{color:var(--light)}
-.menu-btn{display:none;background:none;border:0;color:white;font-size:27px;cursor:pointer}
+
+.menu-btn{
+display:none;
+background:none;
+border:0;
+color:white;
+font-size:28px;
+cursor:pointer;
+padding:5px 9px
+}
+
+/* HERO */
 
 .hero{
 padding:85px 0 60px;
-background:radial-gradient(ellipse at 80% 30%,rgba(120,50,255,.2),transparent 45%),linear-gradient(180deg,#10102b,#090a20)
+background:
+radial-gradient(ellipse at 80% 30%,rgba(120,50,255,.2),transparent 45%),
+linear-gradient(180deg,#10102b,#090a20)
 }
-.hero-grid{display:grid;grid-template-columns:1.1fr .9fr;align-items:center;gap:45px}
+
+.hero-grid{
+display:grid;
+grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);
+align-items:center;
+gap:45px
+}
+
+.hero-content,.hero-visual{min-width:0}
+
 .hero-tag{
-display:inline-block;color:#d8bdff;background:rgba(130,70,255,.15);
-border:1px solid rgba(160,100,255,.3);padding:8px 15px;
-border-radius:30px;font-size:12px;margin-bottom:23px
+display:inline-block;
+color:#d8bdff;
+background:rgba(130,70,255,.15);
+border:1px solid rgba(160,100,255,.3);
+padding:8px 15px;
+border-radius:30px;
+font-size:12px;
+margin-bottom:23px
 }
-.hero h1{font-size:clamp(43px,6vw,70px);line-height:1.05;letter-spacing:-2px;margin-bottom:18px}
+
+.hero h1{
+font-size:clamp(40px,6vw,70px);
+line-height:1.08;
+letter-spacing:-2px;
+margin-bottom:18px;
+overflow-wrap:anywhere
+}
 .hero h1 span{display:block;color:var(--light)}
 .hero h2{font-size:18px;margin-bottom:14px}
 .hero p{color:var(--muted);max-width:530px;margin-bottom:25px;font-size:15px}
 .hero-buttons{display:flex;gap:14px;flex-wrap:wrap}
-.secondary-btn{display:inline-block;padding:12px 22px;border:1px solid var(--border);border-radius:9px;color:white;font-size:13px}
+
+.secondary-btn{
+display:inline-block;
+padding:12px 22px;
+border:1px solid var(--border);
+border-radius:9px;
+color:white;
+font-size:13px
+}
+
 .hero-visual{
-min-height:350px;display:flex;justify-content:center;align-items:center;
-background:radial-gradient(circle,rgba(140,65,255,.3),transparent 65%)
+min-height:350px;
+display:flex;
+justify-content:center;
+align-items:center;
+background:radial-gradient(circle,rgba(140,65,255,.3),transparent 65%);
+min-width:0
 }
+
 .code-card{
-width:100%;max-width:440px;padding:23px;
-border:1px solid rgba(170,110,255,.35);border-radius:18px;
+width:100%;
+max-width:440px;
+min-width:0;
+padding:23px;
+border:1px solid rgba(170,110,255,.35);
+border-radius:18px;
 background:linear-gradient(145deg,#1a1940,#0b0c22);
-box-shadow:0 25px 70px rgba(0,0,0,.4);transform:rotate(-2deg)
+box-shadow:0 25px 70px rgba(0,0,0,.4);
+transform:rotate(-2deg)
 }
+
 .code-top{display:flex;gap:7px;margin-bottom:22px}
 .dot{width:10px;height:10px;border-radius:50%;background:#a15aff}
-.code-card pre{white-space:pre-wrap;color:#d7c8ff;font-size:13px;line-height:2;overflow-wrap:anywhere}
+.code-card pre{
+white-space:pre-wrap;
+color:#d7c8ff;
+font-size:13px;
+line-height:2;
+overflow-wrap:anywhere;
+max-width:100%
+}
 .code-purple{color:#c18aff}
 .code-green{color:#77e5b2}
-.features-row{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;margin-top:55px}
-.feature{display:flex;align-items:center;gap:13px}
+
+.features-row{
+display:grid;
+grid-template-columns:repeat(4,minmax(0,1fr));
+gap:18px;
+margin-top:55px
+}
+.feature{display:flex;align-items:center;gap:13px;min-width:0}
 .feature-icon{
-width:48px;height:48px;display:grid;place-items:center;
-border-radius:13px;background:rgba(135,65,255,.17);
-color:#d1aaff;font-size:23px;flex-shrink:0
+width:48px;
+height:48px;
+display:grid;
+place-items:center;
+border-radius:13px;
+background:rgba(135,65,255,.17);
+color:#d1aaff;
+font-size:23px;
+flex-shrink:0
 }
 .feature strong{display:block;font-size:13px}
 .feature span{display:block;font-size:11px;color:var(--muted)}
 
+/* ABOUT */
+
 .about-section{background:linear-gradient(180deg,#0b0c22,#10102b)}
-.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:45px;align-items:center}
-.about-card{padding:30px;border-radius:22px;background:linear-gradient(145deg,#19183e,#101027);border:1px solid var(--border)}
+.about-grid{
+display:grid;
+grid-template-columns:minmax(0,1fr) minmax(0,1fr);
+gap:45px;
+align-items:center
+}
+.about-card{
+padding:30px;
+border-radius:22px;
+background:linear-gradient(145deg,#19183e,#101027);
+border:1px solid var(--border);
+min-width:0
+}
 .about-card h3{font-size:26px;margin-bottom:18px}
 .about-card p{color:var(--muted);line-height:1.9;margin-bottom:14px}
-.about-list{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:20px}
-.about-list div{padding:12px;background:rgba(125,65,255,.10);border-radius:10px;color:#e7d9ff;font-size:13px}
+.about-list{
+display:grid;
+grid-template-columns:repeat(2,minmax(0,1fr));
+gap:12px;
+margin-top:20px
+}
+.about-list div{
+padding:12px;
+background:rgba(125,65,255,.10);
+border-radius:10px;
+color:#e7d9ff;
+font-size:13px
+}
 .about-visual{
-min-height:330px;border-radius:24px;
+min-height:330px;
+border-radius:24px;
 background:radial-gradient(circle,rgba(135,55,255,.4),transparent 60%),#11112c;
 border:1px solid rgba(160,100,255,.25);
-display:flex;align-items:center;justify-content:center;text-align:center;padding:20px
+display:flex;
+align-items:center;
+justify-content:center;
+text-align:center;
+padding:20px;
+min-width:0
 }
 .big-n{font-size:140px;font-weight:900;color:#ad75ff}
 .about-visual p{color:var(--muted)}
 
+/* SERVICES */
+
 .services-section{background:#090a20}
-.services-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px}
+.services-grid{
+display:grid;
+grid-template-columns:repeat(3,minmax(0,1fr));
+gap:22px
+}
 .service-card{
-padding:28px;border:1px solid var(--border);border-radius:18px;
-background:linear-gradient(145deg,#151532,#0d0e25);transition:.3s
+padding:28px;
+border:1px solid var(--border);
+border-radius:18px;
+background:linear-gradient(145deg,#151532,#0d0e25);
+transition:.3s;
+min-width:0
 }
 .service-card:hover{transform:translateY(-6px);border-color:var(--purple)}
 .service-icon{
-width:55px;height:55px;display:grid;place-items:center;font-size:25px;
-border-radius:14px;background:rgba(126,52,255,.18);margin-bottom:18px
+width:55px;
+height:55px;
+display:grid;
+place-items:center;
+font-size:25px;
+border-radius:14px;
+background:rgba(126,52,255,.18);
+margin-bottom:18px
 }
 .service-card h3{font-size:18px;margin-bottom:12px}
 .service-card p{color:var(--muted);line-height:1.8;font-size:13px}
-  .portfolio-section{background:linear-gradient(180deg,#10102b,#090a20)}
-.portfolio-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px}
+  /* PORTFOLIO */
+
+.portfolio-section{background:linear-gradient(180deg,#10102b,#090a20)}
+.portfolio-grid{
+display:grid;
+grid-template-columns:repeat(3,minmax(0,1fr));
+gap:22px
+}
 .project-card{
-overflow:hidden;border:1px solid var(--border);
-border-radius:18px;background:#14142e;transition:.3s
+overflow:hidden;
+border:1px solid var(--border);
+border-radius:18px;
+background:#14142e;
+transition:.3s;
+min-width:0
 }
 .project-card:hover{transform:translateY(-5px);border-color:var(--purple)}
 .project-image{
-height:190px;display:flex;align-items:center;justify-content:center;
+height:190px;
+display:flex;
+align-items:center;
+justify-content:center;
 background:radial-gradient(circle,rgba(145,65,255,.35),transparent 65%),#151536;
 padding:15px
 }
 .project-preview{
-width:85%;height:125px;padding:14px;border-radius:10px;
-background:#08091c;border:1px solid rgba(180,120,255,.4)
+width:85%;
+max-width:100%;
+height:125px;
+padding:14px;
+border-radius:10px;
+background:#08091c;
+border:1px solid rgba(180,120,255,.4);
+overflow:hidden
 }
 .preview-bar{
-height:7px;width:75%;border-radius:10px;
-background:linear-gradient(90deg,#9d4cff,#5a69ff);margin-bottom:12px
+height:7px;
+width:75%;
+border-radius:10px;
+background:linear-gradient(90deg,#9d4cff,#5a69ff);
+margin-bottom:12px
 }
 .preview-line{height:5px;width:85%;border-radius:10px;background:#45416b;margin:9px 0}
 .preview-line.short{width:50%}
@@ -134,14 +339,23 @@ background:linear-gradient(90deg,#9d4cff,#5a69ff);margin-bottom:12px
 .project-info h3{font-size:18px;margin-bottom:8px}
 .project-info p{color:var(--muted);font-size:13px;line-height:1.7}
 .project-type{
-display:inline-block;font-size:11px;color:#d5b5ff;
-background:rgba(126,52,255,.17);border-radius:20px;
-padding:6px 11px;margin-bottom:12px
+display:inline-block;
+font-size:11px;
+color:#d5b5ff;
+background:rgba(126,52,255,.17);
+border-radius:20px;
+padding:6px 11px;
+margin-bottom:12px
 }
 .project-link{
-display:inline-block;margin-top:16px;padding:10px 15px;
-border-radius:8px;background:linear-gradient(135deg,#a45aff,#6134ed);
-color:white;font-size:12px;font-weight:bold
+display:inline-block;
+margin-top:16px;
+padding:10px 15px;
+border-radius:8px;
+background:linear-gradient(135deg,#a45aff,#6134ed);
+color:white;
+font-size:12px;
+font-weight:bold
 }
 .project-link:hover{opacity:.85;transform:translateY(-2px)}
 .restaurant-preview{background:linear-gradient(135deg,#17120e,#352316);border-color:#b68a50}
@@ -155,15 +369,26 @@ color:white;font-size:12px;font-weight:bold
 .nova-preview .preview-bar{background:linear-gradient(90deg,#2563eb,#f97316)}
 .nova-preview .preview-line{background:#405a86}
 
+/* PRICING */
+
 .pricing-section{background:#090a20}
-.pricing-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px}
+.pricing-grid{
+display:grid;
+grid-template-columns:repeat(3,minmax(0,1fr));
+gap:22px
+}
 .price-card{
-padding:30px 25px;background:linear-gradient(145deg,#171738,#0e0f27);
-border:1px solid var(--border);border-radius:22px;transition:.3s
+padding:30px 25px;
+background:linear-gradient(145deg,#171738,#0e0f27);
+border:1px solid var(--border);
+border-radius:22px;
+transition:.3s;
+min-width:0
 }
 .price-card:hover{transform:translateY(-6px);border-color:#9755ff}
 .price-card.featured{
-border:1px solid #994cff;box-shadow:0 0 35px rgba(125,44,255,.17);
+border:1px solid #994cff;
+box-shadow:0 0 35px rgba(125,44,255,.17);
 background:linear-gradient(145deg,#24154d,#11112b)
 }
 .price-label{color:#c49aff;font-size:12px;font-weight:700;letter-spacing:1px}
@@ -176,37 +401,62 @@ background:linear-gradient(145deg,#24154d,#11112b)
 .price-features li:before{content:"✓";color:#b77aff;margin-right:10px;font-weight:800}
 .price-card .primary-btn{display:block;text-align:center;width:100%}
 
+/* CONTACT */
+
 .contact-section{
 background:radial-gradient(ellipse at 50% 100%,rgba(110,42,255,.18),transparent 60%),#10102b
 }
-.contact-grid{display:grid;grid-template-columns:.85fr 1.15fr;gap:40px;align-items:start}
+.contact-grid{
+display:grid;
+grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);
+gap:40px;
+align-items:start
+}
 .contact-info h3{font-size:28px;margin-bottom:18px}
 .contact-info p{color:var(--muted);line-height:1.8;margin-bottom:25px}
 .contact-detail{
-display:flex;align-items:center;gap:14px;padding:16px;margin-bottom:12px;
-border:1px solid var(--border);border-radius:14px;
-background:rgba(255,255,255,.03);overflow-wrap:anywhere
+display:flex;
+align-items:center;
+gap:14px;
+padding:16px;
+margin-bottom:12px;
+border:1px solid var(--border);
+border-radius:14px;
+background:rgba(255,255,255,.03);
+overflow-wrap:anywhere
 }
 .contact-detail span{font-size:22px}
 .contact-detail strong{display:block;font-size:13px;margin-bottom:5px}
 .contact-detail small{color:var(--muted);font-size:12px;overflow-wrap:anywhere}
 .contact-form{
-padding:28px;border:1px solid var(--border);border-radius:22px;
-background:linear-gradient(145deg,#19183c,#101027)
+padding:28px;
+border:1px solid var(--border);
+border-radius:22px;
+background:linear-gradient(145deg,#19183c,#101027);
+min-width:0
 }
 .contact-form h3{font-size:23px;margin-bottom:23px}
 .form-group{margin-bottom:17px}
 .form-group label{display:block;font-size:13px;margin-bottom:9px;color:#e0dcf1}
 .form-group input,.form-group textarea,.form-group select{
-width:100%;padding:14px;background:#090a20;
-border:1px solid rgba(255,255,255,.13);border-radius:10px;
-outline:none;color:white;font-family:inherit;font-size:14px
+width:100%;
+max-width:100%;
+padding:14px;
+background:#090a20;
+border:1px solid rgba(255,255,255,.13);
+border-radius:10px;
+outline:none;
+color:white;
+font-family:inherit;
+font-size:14px
 }
 .form-group input:focus,.form-group textarea:focus,.form-group select:focus{border-color:#9852ff}
 .form-group textarea{min-height:120px;resize:vertical}
 .form-group select option{background:#10102b}
 .contact-form button{width:100%}
 .form-note{color:var(--muted);font-size:11px;line-height:1.6;margin-top:13px}
+
+/* FOOTER */
 
 footer{background:#070817;border-top:1px solid var(--border);padding:40px 0 25px}
 .footer-content{display:flex;justify-content:space-between;align-items:center;gap:25px;flex-wrap:wrap}
@@ -215,57 +465,99 @@ footer{background:#070817;border-top:1px solid var(--border);padding:40px 0 25px
 .footer-links a{font-size:12px;color:var(--muted)}
 .footer-links a:hover{color:#c58aff}
 .copyright{
-border-top:1px solid var(--border);margin-top:30px;
-padding-top:22px;text-align:center;color:#8988a7;font-size:11px
+border-top:1px solid var(--border);
+margin-top:30px;
+padding-top:22px;
+text-align:center;
+color:#8988a7;
+font-size:11px
 }
 .whatsapp-float{
-position:fixed;right:22px;bottom:22px;z-index:99;
-width:56px;height:56px;border-radius:50%;display:grid;
-place-items:center;background:#20c66b;color:white;
-font-size:27px;box-shadow:0 8px 25px rgba(0,0,0,.4)
+position:fixed;
+right:18px;
+bottom:18px;
+z-index:99;
+width:54px;
+height:54px;
+border-radius:50%;
+display:grid;
+place-items:center;
+background:#20c66b;
+color:white;
+font-size:27px;
+box-shadow:0 8px 25px rgba(0,0,0,.4)
 }
+
+/* TABLET */
 
 @media(max-width:950px){
 .nav-links{gap:13px}
 .nav-links a{font-size:12px}
 .navbar>.primary-btn{padding:11px 14px}
-.hero-grid{grid-template-columns:1fr 1fr}
+.hero-grid{gap:25px}
 .services-grid,.portfolio-grid,.pricing-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
 }
-@media(max-width:760px){
-section{padding:65px 0}
+
+/* MOBILE NAVIGATION */
+
+@media(max-width:900px){
 .navbar{min-height:70px}
 .logo{font-size:17px}
-.menu-btn{display:block}
+.menu-btn{display:block;margin-left:auto}
 .navbar>.primary-btn{display:none}
 .nav-links{
-display:none;position:absolute;top:70px;left:0;width:100%;
-padding:22px 5%;background:#10102b;border-bottom:1px solid var(--border);
-flex-direction:column;align-items:flex-start;gap:20px
+display:none;
+position:absolute;
+top:70px;
+left:0;
+right:0;
+width:100%;
+padding:22px 5%;
+background:#10102b;
+border-bottom:1px solid var(--border);
+flex-direction:column;
+align-items:flex-start;
+gap:18px;
+box-shadow:0 15px 25px rgba(0,0,0,.25)
 }
 .nav-links.active{display:flex}
-.hero{padding-top:60px}
-.hero-grid,.about-grid,.contact-grid{grid-template-columns:1fr;gap:30px}
-.hero h1{font-size:clamp(42px,11vw,62px)}
-.hero-visual{min-height:280px}
-.code-card{transform:none}
+.nav-links li{width:100%}
+.nav-links a{display:block;font-size:15px;padding:5px 0}
+}
+
+/* MOBILE LAYOUT */
+
+@media(max-width:760px){
+section{padding:65px 0}
+.container{width:90%}
+.hero{padding:55px 0 50px}
+.hero-grid,.about-grid,.contact-grid{grid-template-columns:minmax(0,1fr);gap:30px}
+.hero h1{font-size:clamp(38px,10vw,58px);letter-spacing:-1.5px}
+.hero-visual{min-height:260px;width:100%}
+.code-card{transform:none;padding:20px}
+.code-card pre{font-size:12px}
 .features-row{grid-template-columns:repeat(2,minmax(0,1fr));gap:22px 12px}
 .feature{gap:9px}
 .feature-icon{width:42px;height:42px}
 .feature strong{font-size:12px}
 .feature span{font-size:10px}
 .section-heading h2{font-size:30px}
-.services-grid,.portfolio-grid,.pricing-grid{grid-template-columns:1fr}
+.services-grid,.portfolio-grid,.pricing-grid{grid-template-columns:minmax(0,1fr)}
 .about-visual{min-height:260px}
 .big-n{font-size:110px}
 .footer-content{flex-direction:column;align-items:flex-start}
 .footer-links{gap:15px}
 .contact-form{padding:22px}
 }
-@media(max-width:380px){
-.features-row{grid-template-columns:1fr}
+
+@media(max-width:420px){
+.logo{font-size:15px;letter-spacing:.5px}
+.hero h1{font-size:39px}
+.hero-buttons{flex-direction:column}
 .hero-buttons a{width:100%;text-align:center}
-.about-list{grid-template-columns:1fr}
+.features-row{grid-template-columns:minmax(0,1fr)}
+.about-list{grid-template-columns:minmax(0,1fr)}
+.project-image{height:175px}
 }
 </style>
 </head>
@@ -274,7 +566,8 @@ flex-direction:column;align-items:flex-start;gap:20px
 <header>
 <div class="container navbar">
 <a href="#home" class="logo">NEXORA <span>WEB STUDIO</span></a>
-<button class="menu-btn" id="menuBtn" aria-label="Open menu">☰</button>
+<button class="menu-btn" id="menuBtn" aria-label="Open menu" aria-expanded="false">☰</button>
+
 <ul class="nav-links" id="navLinks">
 <li><a href="#home">Home</a></li>
 <li><a href="#about">About</a></li>
@@ -283,6 +576,7 @@ flex-direction:column;align-items:flex-start;gap:20px
 <li><a href="#pricing">Pricing</a></li>
 <li><a href="#contact">Contact</a></li>
 </ul>
+
 <a href="#contact" class="primary-btn">Let's Talk</a>
 </div>
 </header>
@@ -291,11 +585,13 @@ flex-direction:column;align-items:flex-start;gap:20px
 <section class="hero" id="home">
 <div class="container">
 <div class="hero-grid">
+
 <div class="hero-content">
 <div class="hero-tag">✦ YOUR DIGITAL PARTNER</div>
 <h1>Turning Ideas Into <span>Powerful Websites</span></h1>
 <h2>NEXORA WEB STUDIO</h2>
 <p>Professional Website Development Services for a Global Audience. Modern. Fast. SEO-Friendly. Let's build something amazing together! We create beautiful digital experiences that help businesses grow online.</p>
+
 <div class="hero-buttons">
 <a href="#contact" class="primary-btn">Start a Project →</a>
 <a href="#portfolio" class="secondary-btn">▷ Watch Demo</a>
@@ -304,7 +600,11 @@ flex-direction:column;align-items:flex-start;gap:20px
 
 <div class="hero-visual">
 <div class="code-card">
-<div class="code-top"><span class="dot"></span><span class="dot"></span><span class="dot"></span></div>
+<div class="code-top">
+<span class="dot"></span>
+<span class="dot"></span>
+<span class="dot"></span>
+</div>
 <pre><span class="code-purple">index.html</span>
 
 &lt;html&gt;
@@ -320,6 +620,7 @@ flex-direction:column;align-items:flex-start;gap:20px
 <span class="code-green">HTML5  CSS3  JavaScript</span></pre>
 </div>
 </div>
+
 </div>
 
 <div class="features-row">
@@ -337,18 +638,26 @@ flex-direction:column;align-items:flex-start;gap:20px
 <h2>About <span class="highlight">NEXORA</span></h2>
 <p>We turn business ideas into modern digital experiences.</p>
 </div>
+
 <div class="about-grid">
 <div class="about-card">
 <h3>Building Digital Experiences That Matter</h3>
 <p>Welcome to NEXORA WEB STUDIO. We create modern, responsive and user-friendly websites for businesses and individuals around the world.</p>
 <p>Our focus is on clean design, smooth performance, mobile-friendly layouts and professional presentation.</p>
 <div class="about-list">
-<div>✓ Modern Design</div><div>✓ Mobile Friendly</div>
-<div>✓ Clean Code</div><div>✓ Global Service</div>
+<div>✓ Modern Design</div>
+<div>✓ Mobile Friendly</div>
+<div>✓ Clean Code</div>
+<div>✓ Global Service</div>
 </div>
 </div>
+
 <div class="about-visual">
-<div><div class="big-n">N</div><h3>NEXORA WEB STUDIO</h3><p>Turning Ideas Into Powerful Websites</p></div>
+<div>
+<div class="big-n">N</div>
+<h3>NEXORA WEB STUDIO</h3>
+<p>Turning Ideas Into Powerful Websites</p>
+</div>
 </div>
 </div>
 </div>
@@ -360,6 +669,7 @@ flex-direction:column;align-items:flex-start;gap:20px
 <h2>Our <span class="highlight">Services</span></h2>
 <p>Professional website solutions designed to help your business build a strong online presence.</p>
 </div>
+
 <div class="services-grid">
 <div class="service-card"><div class="service-icon">🌐</div><h3>Business Websites</h3><p>Professional websites that introduce your business, services and contact information to customers.</p></div>
 <div class="service-card"><div class="service-icon">🚀</div><h3>Landing Pages</h3><p>Attractive landing pages designed to present your offer and encourage visitors to contact you.</p></div>
@@ -379,7 +689,6 @@ flex-direction:column;align-items:flex-start;gap:20px
 
 <div class="portfolio-grid">
 
-<!-- GRAND PLATE -->
 <div class="project-card">
 <div class="project-image">
 <div class="project-preview restaurant-preview">
@@ -397,7 +706,6 @@ flex-direction:column;align-items:flex-start;gap:20px
 </div>
 </div>
 
-<!-- ELITE ESTATES -->
 <div class="project-card">
 <div class="project-image">
 <div class="project-preview estate-preview">
@@ -416,7 +724,6 @@ flex-direction:column;align-items:flex-start;gap:20px
 </div>
 </div>
 
-<!-- NOVAMART -->
 <div class="project-card">
 <div class="project-image">
 <div class="project-preview nova-preview">
@@ -430,12 +737,11 @@ flex-direction:column;align-items:flex-start;gap:20px
 <div class="project-info">
 <span class="project-type">LIVE DEMO PROJECT</span>
 <h3>NOVAMART E-COMMERCE</h3>
-<p>Modern online shopping website featuring product categories, featured products, add-to-cart functionality and responsive design.</p>
+<p>Modern online shopping website featuring product categories, featured products and add-to-cart functionality.</p>
 <a class="project-link" href="https://trustedbundleseller-cmyk.github.io/novamart-store/" target="_blank" rel="noopener noreferrer">View Live Demo →</a>
 </div>
 </div>
 
-<!-- CLEANING COMPANY -->
 <div class="project-card">
 <div class="project-image">
 <div class="project-preview">
@@ -584,7 +890,6 @@ flex-direction:column;align-items:flex-start;gap:20px
 </div>
 </div>
 </section>
-
 </main>
 
 <footer>
@@ -611,8 +916,8 @@ flex-direction:column;align-items:flex-start;gap:20px
 </div>
 </footer>
 
-<!-- Replace WhatsApp number with your real number -->
-<a class="whatsapp-float" href="https://wa.me/1234567890" target="_blank" rel="noopener" aria-label="WhatsApp">✆</a>
+<!-- Replace with your real WhatsApp number -->
+<a class="whatsapp-float" href="https://wa.me/1234567890" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp">✆</a>
 
 <script>
 document.getElementById("year").textContent = new Date().getFullYear();
@@ -621,12 +926,16 @@ const menuBtn = document.getElementById("menuBtn");
 const navLinks = document.getElementById("navLinks");
 
 menuBtn.addEventListener("click", function(){
-navLinks.classList.toggle("active");
+const isOpen = navLinks.classList.toggle("active");
+menuBtn.setAttribute("aria-expanded", isOpen ? "true" : "false");
+menuBtn.textContent = isOpen ? "✕" : "☰";
 });
 
 document.querySelectorAll(".nav-links a").forEach(function(link){
 link.addEventListener("click", function(){
 navLinks.classList.remove("active");
+menuBtn.setAttribute("aria-expanded", "false");
+menuBtn.textContent = "☰";
 });
 });
 
