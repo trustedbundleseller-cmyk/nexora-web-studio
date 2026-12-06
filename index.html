@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -9,7 +8,11 @@
 
 <style>
 *{margin:0;padding:0;box-sizing:border-box}
-:root{--bg:#090a20;--card:#151532;--purple:#914dff;--light:#c69aff;--white:#fff;--muted:#aaa9c5;--border:rgba(255,255,255,.10)}
+:root{
+--bg:#090a20;--card:#151532;--purple:#914dff;
+--light:#c69aff;--white:#fff;--muted:#aaa9c5;
+--border:rgba(255,255,255,.10)
+}
 html{scroll-behavior:smooth;scroll-padding-top:85px}
 body{font-family:Arial,sans-serif;background:var(--bg);color:var(--white);line-height:1.6}
 a{text-decoration:none;color:inherit}
@@ -19,7 +22,12 @@ section{padding:85px 0}
 .section-heading h2{font-size:36px;margin-bottom:12px}
 .section-heading p{color:var(--muted)}
 .highlight{color:var(--light)}
-.primary-btn{display:inline-block;padding:13px 23px;border-radius:9px;background:linear-gradient(135deg,#a45aff,#6134ed);color:white;font-weight:bold;font-size:13px;border:0;cursor:pointer;transition:.3s}
+.primary-btn{
+display:inline-block;padding:13px 23px;border-radius:9px;
+background:linear-gradient(135deg,#a45aff,#6134ed);
+color:white;font-weight:bold;font-size:13px;border:0;
+cursor:pointer;transition:.3s
+}
 .primary-btn:hover{transform:translateY(-3px);box-shadow:0 10px 30px rgba(120,60,255,.3)}
 header{background:rgba(9,10,32,.97);border-bottom:1px solid var(--border);position:sticky;top:0;z-index:100}
 .navbar{min-height:78px;display:flex;justify-content:space-between;align-items:center;position:relative;gap:15px}
@@ -30,17 +38,32 @@ header{background:rgba(9,10,32,.97);border-bottom:1px solid var(--border);positi
 .nav-links a:hover{color:var(--light)}
 .menu-btn{display:none;background:none;border:0;color:white;font-size:27px;cursor:pointer}
 
-.hero{padding:85px 0 60px;background:radial-gradient(ellipse at 80% 30%,rgba(120,50,255,.2),transparent 45%),linear-gradient(180deg,#10102b,#090a20)}
+.hero{
+padding:85px 0 60px;
+background:radial-gradient(ellipse at 80% 30%,rgba(120,50,255,.2),transparent 45%),linear-gradient(180deg,#10102b,#090a20)
+}
 .hero-grid{display:grid;grid-template-columns:1.1fr .9fr;align-items:center;gap:45px}
-.hero-tag{display:inline-block;color:#d8bdff;background:rgba(130,70,255,.15);border:1px solid rgba(160,100,255,.3);padding:8px 15px;border-radius:30px;font-size:12px;margin-bottom:23px}
+.hero-tag{
+display:inline-block;color:#d8bdff;background:rgba(130,70,255,.15);
+border:1px solid rgba(160,100,255,.3);padding:8px 15px;
+border-radius:30px;font-size:12px;margin-bottom:23px
+}
 .hero h1{font-size:clamp(43px,6vw,70px);line-height:1.05;letter-spacing:-2px;margin-bottom:18px}
 .hero h1 span{display:block;color:var(--light)}
 .hero h2{font-size:18px;margin-bottom:14px}
 .hero p{color:var(--muted);max-width:530px;margin-bottom:25px;font-size:15px}
 .hero-buttons{display:flex;gap:14px;flex-wrap:wrap}
 .secondary-btn{display:inline-block;padding:12px 22px;border:1px solid var(--border);border-radius:9px;color:white;font-size:13px}
-.hero-visual{min-height:350px;display:flex;justify-content:center;align-items:center;background:radial-gradient(circle,rgba(140,65,255,.3),transparent 65%)}
-.code-card{width:100%;max-width:440px;padding:23px;border:1px solid rgba(170,110,255,.35);border-radius:18px;background:linear-gradient(145deg,#1a1940,#0b0c22);box-shadow:0 25px 70px rgba(0,0,0,.4);transform:rotate(-2deg)}
+.hero-visual{
+min-height:350px;display:flex;justify-content:center;align-items:center;
+background:radial-gradient(circle,rgba(140,65,255,.3),transparent 65%)
+}
+.code-card{
+width:100%;max-width:440px;padding:23px;
+border:1px solid rgba(170,110,255,.35);border-radius:18px;
+background:linear-gradient(145deg,#1a1940,#0b0c22);
+box-shadow:0 25px 70px rgba(0,0,0,.4);transform:rotate(-2deg)
+}
 .code-top{display:flex;gap:7px;margin-bottom:22px}
 .dot{width:10px;height:10px;border-radius:50%;background:#a15aff}
 .code-card pre{white-space:pre-wrap;color:#d7c8ff;font-size:13px;line-height:2;overflow-wrap:anywhere}
@@ -48,7 +71,11 @@ header{background:rgba(9,10,32,.97);border-bottom:1px solid var(--border);positi
 .code-green{color:#77e5b2}
 .features-row{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;margin-top:55px}
 .feature{display:flex;align-items:center;gap:13px}
-.feature-icon{width:48px;height:48px;display:grid;place-items:center;border-radius:13px;background:rgba(135,65,255,.17);color:#d1aaff;font-size:23px;flex-shrink:0}
+.feature-icon{
+width:48px;height:48px;display:grid;place-items:center;
+border-radius:13px;background:rgba(135,65,255,.17);
+color:#d1aaff;font-size:23px;flex-shrink:0
+}
 .feature strong{display:block;font-size:13px}
 .feature span{display:block;font-size:11px;color:var(--muted)}
 
@@ -59,17 +86,187 @@ header{background:rgba(9,10,32,.97);border-bottom:1px solid var(--border);positi
 .about-card p{color:var(--muted);line-height:1.9;margin-bottom:14px}
 .about-list{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:20px}
 .about-list div{padding:12px;background:rgba(125,65,255,.10);border-radius:10px;color:#e7d9ff;font-size:13px}
-.about-visual{min-height:330px;border-radius:24px;background:radial-gradient(circle,rgba(135,55,255,.4),transparent 60%),#11112c;border:1px solid rgba(160,100,255,.25);display:flex;align-items:center;justify-content:center;text-align:center;padding:20px}
+.about-visual{
+min-height:330px;border-radius:24px;
+background:radial-gradient(circle,rgba(135,55,255,.4),transparent 60%),#11112c;
+border:1px solid rgba(160,100,255,.25);
+display:flex;align-items:center;justify-content:center;text-align:center;padding:20px
+}
 .big-n{font-size:140px;font-weight:900;color:#ad75ff}
 .about-visual p{color:var(--muted)}
 
 .services-section{background:#090a20}
 .services-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px}
-.service-card{padding:28px;border:1px solid var(--border);border-radius:18px;background:linear-gradient(145deg,#151532,#0d0e25);transition:.3s}
+.service-card{
+padding:28px;border:1px solid var(--border);border-radius:18px;
+background:linear-gradient(145deg,#151532,#0d0e25);transition:.3s
+}
 .service-card:hover{transform:translateY(-6px);border-color:var(--purple)}
-.service-icon{width:55px;height:55px;display:grid;place-items:center;font-size:25px;border-radius:14px;background:rgba(126,52,255,.18);margin-bottom:18px}
+.service-icon{
+width:55px;height:55px;display:grid;place-items:center;font-size:25px;
+border-radius:14px;background:rgba(126,52,255,.18);margin-bottom:18px
+}
 .service-card h3{font-size:18px;margin-bottom:12px}
 .service-card p{color:var(--muted);line-height:1.8;font-size:13px}
+  .portfolio-section{background:linear-gradient(180deg,#10102b,#090a20)}
+.portfolio-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px}
+.project-card{
+overflow:hidden;border:1px solid var(--border);
+border-radius:18px;background:#14142e;transition:.3s
+}
+.project-card:hover{transform:translateY(-5px);border-color:var(--purple)}
+.project-image{
+height:190px;display:flex;align-items:center;justify-content:center;
+background:radial-gradient(circle,rgba(145,65,255,.35),transparent 65%),#151536;
+padding:15px
+}
+.project-preview{
+width:85%;height:125px;padding:14px;border-radius:10px;
+background:#08091c;border:1px solid rgba(180,120,255,.4)
+}
+.preview-bar{
+height:7px;width:75%;border-radius:10px;
+background:linear-gradient(90deg,#9d4cff,#5a69ff);margin-bottom:12px
+}
+.preview-line{height:5px;width:85%;border-radius:10px;background:#45416b;margin:9px 0}
+.preview-line.short{width:50%}
+.project-info{padding:22px}
+.project-info h3{font-size:18px;margin-bottom:8px}
+.project-info p{color:var(--muted);font-size:13px;line-height:1.7}
+.project-type{
+display:inline-block;font-size:11px;color:#d5b5ff;
+background:rgba(126,52,255,.17);border-radius:20px;
+padding:6px 11px;margin-bottom:12px
+}
+.project-link{
+display:inline-block;margin-top:16px;padding:10px 15px;
+border-radius:8px;background:linear-gradient(135deg,#a45aff,#6134ed);
+color:white;font-size:12px;font-weight:bold
+}
+.project-link:hover{opacity:.85;transform:translateY(-2px)}
+.restaurant-preview{background:linear-gradient(135deg,#17120e,#352316);border-color:#b68a50}
+.restaurant-preview .preview-bar{background:linear-gradient(90deg,#d6ad62,#fff0c2)}
+.restaurant-preview .preview-line{background:#806b52}
+.restaurant-name{text-align:center;color:#e4bc78;font-weight:bold;font-size:13px;margin-top:18px;letter-spacing:1px}
+.estate-preview{background:linear-gradient(135deg,#101c30,#273e5a);border-color:#c5a66a}
+.estate-preview .preview-bar{background:linear-gradient(90deg,#c5a66a,#f5e4b7)}
+.estate-preview .preview-line{background:#52647c}
+.nova-preview{background:linear-gradient(135deg,#10254a,#183b78);border-color:#60a5fa}
+.nova-preview .preview-bar{background:linear-gradient(90deg,#2563eb,#f97316)}
+.nova-preview .preview-line{background:#405a86}
+
+.pricing-section{background:#090a20}
+.pricing-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px}
+.price-card{
+padding:30px 25px;background:linear-gradient(145deg,#171738,#0e0f27);
+border:1px solid var(--border);border-radius:22px;transition:.3s
+}
+.price-card:hover{transform:translateY(-6px);border-color:#9755ff}
+.price-card.featured{
+border:1px solid #994cff;box-shadow:0 0 35px rgba(125,44,255,.17);
+background:linear-gradient(145deg,#24154d,#11112b)
+}
+.price-label{color:#c49aff;font-size:12px;font-weight:700;letter-spacing:1px}
+.price-card h3{font-size:21px;margin:17px 0}
+.price{font-size:38px;font-weight:900;margin-bottom:8px}
+.price small{font-size:13px;color:var(--muted);font-weight:400}
+.price-card p{color:var(--muted);font-size:13px;line-height:1.7;margin-bottom:22px}
+.price-features{list-style:none;margin:25px 0;padding:0}
+.price-features li{color:#d7d5e9;font-size:13px;padding:11px 0;border-bottom:1px solid var(--border)}
+.price-features li:before{content:"✓";color:#b77aff;margin-right:10px;font-weight:800}
+.price-card .primary-btn{display:block;text-align:center;width:100%}
+
+.contact-section{
+background:radial-gradient(ellipse at 50% 100%,rgba(110,42,255,.18),transparent 60%),#10102b
+}
+.contact-grid{display:grid;grid-template-columns:.85fr 1.15fr;gap:40px;align-items:start}
+.contact-info h3{font-size:28px;margin-bottom:18px}
+.contact-info p{color:var(--muted);line-height:1.8;margin-bottom:25px}
+.contact-detail{
+display:flex;align-items:center;gap:14px;padding:16px;margin-bottom:12px;
+border:1px solid var(--border);border-radius:14px;
+background:rgba(255,255,255,.03);overflow-wrap:anywhere
+}
+.contact-detail span{font-size:22px}
+.contact-detail strong{display:block;font-size:13px;margin-bottom:5px}
+.contact-detail small{color:var(--muted);font-size:12px;overflow-wrap:anywhere}
+.contact-form{
+padding:28px;border:1px solid var(--border);border-radius:22px;
+background:linear-gradient(145deg,#19183c,#101027)
+}
+.contact-form h3{font-size:23px;margin-bottom:23px}
+.form-group{margin-bottom:17px}
+.form-group label{display:block;font-size:13px;margin-bottom:9px;color:#e0dcf1}
+.form-group input,.form-group textarea,.form-group select{
+width:100%;padding:14px;background:#090a20;
+border:1px solid rgba(255,255,255,.13);border-radius:10px;
+outline:none;color:white;font-family:inherit;font-size:14px
+}
+.form-group input:focus,.form-group textarea:focus,.form-group select:focus{border-color:#9852ff}
+.form-group textarea{min-height:120px;resize:vertical}
+.form-group select option{background:#10102b}
+.contact-form button{width:100%}
+.form-note{color:var(--muted);font-size:11px;line-height:1.6;margin-top:13px}
+
+footer{background:#070817;border-top:1px solid var(--border);padding:40px 0 25px}
+.footer-content{display:flex;justify-content:space-between;align-items:center;gap:25px;flex-wrap:wrap}
+.footer-brand p{color:var(--muted);font-size:12px;margin-top:12px}
+.footer-links{display:flex;gap:20px;flex-wrap:wrap}
+.footer-links a{font-size:12px;color:var(--muted)}
+.footer-links a:hover{color:#c58aff}
+.copyright{
+border-top:1px solid var(--border);margin-top:30px;
+padding-top:22px;text-align:center;color:#8988a7;font-size:11px
+}
+.whatsapp-float{
+position:fixed;right:22px;bottom:22px;z-index:99;
+width:56px;height:56px;border-radius:50%;display:grid;
+place-items:center;background:#20c66b;color:white;
+font-size:27px;box-shadow:0 8px 25px rgba(0,0,0,.4)
+}
+
+@media(max-width:950px){
+.nav-links{gap:13px}
+.nav-links a{font-size:12px}
+.navbar>.primary-btn{padding:11px 14px}
+.hero-grid{grid-template-columns:1fr 1fr}
+.services-grid,.portfolio-grid,.pricing-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media(max-width:760px){
+section{padding:65px 0}
+.navbar{min-height:70px}
+.logo{font-size:17px}
+.menu-btn{display:block}
+.navbar>.primary-btn{display:none}
+.nav-links{
+display:none;position:absolute;top:70px;left:0;width:100%;
+padding:22px 5%;background:#10102b;border-bottom:1px solid var(--border);
+flex-direction:column;align-items:flex-start;gap:20px
+}
+.nav-links.active{display:flex}
+.hero{padding-top:60px}
+.hero-grid,.about-grid,.contact-grid{grid-template-columns:1fr;gap:30px}
+.hero h1{font-size:clamp(42px,11vw,62px)}
+.hero-visual{min-height:280px}
+.code-card{transform:none}
+.features-row{grid-template-columns:repeat(2,minmax(0,1fr));gap:22px 12px}
+.feature{gap:9px}
+.feature-icon{width:42px;height:42px}
+.feature strong{font-size:12px}
+.feature span{font-size:10px}
+.section-heading h2{font-size:30px}
+.services-grid,.portfolio-grid,.pricing-grid{grid-template-columns:1fr}
+.about-visual{min-height:260px}
+.big-n{font-size:110px}
+.footer-content{flex-direction:column;align-items:flex-start}
+.footer-links{gap:15px}
+.contact-form{padding:22px}
+}
+@media(max-width:380px){
+.features-row{grid-template-columns:1fr}
+.hero-buttons a{width:100%;text-align:center}
+.about-list{grid-template-columns:1fr}
+}
 </style>
 </head>
 
@@ -136,7 +333,10 @@ header{background:rgba(9,10,32,.97);border-bottom:1px solid var(--border);positi
 
 <section class="about-section" id="about">
 <div class="container">
-<div class="section-heading"><h2>About <span class="highlight">NEXORA</span></h2><p>We turn business ideas into modern digital experiences.</p></div>
+<div class="section-heading">
+<h2>About <span class="highlight">NEXORA</span></h2>
+<p>We turn business ideas into modern digital experiences.</p>
+</div>
 <div class="about-grid">
 <div class="about-card">
 <h3>Building Digital Experiences That Matter</h3>
@@ -147,14 +347,19 @@ header{background:rgba(9,10,32,.97);border-bottom:1px solid var(--border);positi
 <div>✓ Clean Code</div><div>✓ Global Service</div>
 </div>
 </div>
-<div class="about-visual"><div><div class="big-n">N</div><h3>NEXORA WEB STUDIO</h3><p>Turning Ideas Into Powerful Websites</p></div></div>
+<div class="about-visual">
+<div><div class="big-n">N</div><h3>NEXORA WEB STUDIO</h3><p>Turning Ideas Into Powerful Websites</p></div>
+</div>
 </div>
 </div>
 </section>
 
 <section class="services-section" id="services">
 <div class="container">
-<div class="section-heading"><h2>Our <span class="highlight">Services</span></h2><p>Professional website solutions designed to help your business build a strong online presence.</p></div>
+<div class="section-heading">
+<h2>Our <span class="highlight">Services</span></h2>
+<p>Professional website solutions designed to help your business build a strong online presence.</p>
+</div>
 <div class="services-grid">
 <div class="service-card"><div class="service-icon">🌐</div><h3>Business Websites</h3><p>Professional websites that introduce your business, services and contact information to customers.</p></div>
 <div class="service-card"><div class="service-icon">🚀</div><h3>Landing Pages</h3><p>Attractive landing pages designed to present your offer and encourage visitors to contact you.</p></div>
@@ -165,112 +370,6 @@ header{background:rgba(9,10,32,.97);border-bottom:1px solid var(--border);positi
 </div>
 </div>
 </section>
-</main>
-
-<style>
-.portfolio-section{background:linear-gradient(180deg,#10102b,#090a20)}
-.portfolio-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px}
-.project-card{overflow:hidden;border:1px solid var(--border);border-radius:18px;background:#14142e;transition:.3s}
-.project-card:hover{transform:translateY(-5px);border-color:var(--purple)}
-.project-image{height:190px;display:flex;align-items:center;justify-content:center;background:radial-gradient(circle,rgba(145,65,255,.35),transparent 65%),#151536;padding:15px}
-.project-preview{width:85%;height:125px;padding:14px;border-radius:10px;background:#08091c;border:1px solid rgba(180,120,255,.4)}
-.preview-bar{height:7px;width:75%;border-radius:10px;background:linear-gradient(90deg,#9d4cff,#5a69ff);margin-bottom:12px}
-.preview-line{height:5px;width:85%;border-radius:10px;background:#45416b;margin:9px 0}
-.preview-line.short{width:50%}
-.project-info{padding:22px}
-.project-info h3{font-size:18px;margin-bottom:8px}
-.project-info p{color:var(--muted);font-size:13px;line-height:1.7}
-.project-type{display:inline-block;font-size:11px;color:#d5b5ff;background:rgba(126,52,255,.17);border-radius:20px;padding:6px 11px;margin-bottom:12px}
-.project-link{display:inline-block;margin-top:16px;padding:10px 15px;border-radius:8px;background:linear-gradient(135deg,#a45aff,#6134ed);color:white;font-size:12px;font-weight:bold}
-.project-link:hover{opacity:.85;transform:translateY(-2px)}
-.restaurant-preview{background:linear-gradient(135deg,#17120e,#352316);border-color:#b68a50}
-.restaurant-preview .preview-bar{background:linear-gradient(90deg,#d6ad62,#fff0c2)}
-.restaurant-preview .preview-line{background:#806b52}
-.restaurant-name{text-align:center;color:#e4bc78;font-weight:bold;font-size:13px;margin-top:18px;letter-spacing:1px}
-
-.pricing-section{background:#090a20}
-.pricing-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px}
-.price-card{padding:30px 25px;background:linear-gradient(145deg,#171738,#0e0f27);border:1px solid var(--border);border-radius:22px;transition:.3s}
-.price-card:hover{transform:translateY(-6px);border-color:#9755ff}
-.price-card.featured{border:1px solid #994cff;box-shadow:0 0 35px rgba(125,44,255,.17);background:linear-gradient(145deg,#24154d,#11112b)}
-.price-label{color:#c49aff;font-size:12px;font-weight:700;letter-spacing:1px}
-.price-card h3{font-size:21px;margin:17px 0}
-.price{font-size:38px;font-weight:900;margin-bottom:8px}
-.price small{font-size:13px;color:var(--muted);font-weight:400}
-.price-card p{color:var(--muted);font-size:13px;line-height:1.7;margin-bottom:22px}
-.price-features{list-style:none;margin:25px 0;padding:0}
-.price-features li{color:#d7d5e9;font-size:13px;padding:11px 0;border-bottom:1px solid var(--border)}
-.price-features li:before{content:"✓";color:#b77aff;margin-right:10px;font-weight:800}
-.price-card .primary-btn{display:block;text-align:center;width:100%}
-
-.contact-section{background:radial-gradient(ellipse at 50% 100%,rgba(110,42,255,.18),transparent 60%),#10102b}
-.contact-grid{display:grid;grid-template-columns:.85fr 1.15fr;gap:40px;align-items:start}
-.contact-info h3{font-size:28px;margin-bottom:18px}
-.contact-info p{color:var(--muted);line-height:1.8;margin-bottom:25px}
-.contact-detail{display:flex;align-items:center;gap:14px;padding:16px;margin-bottom:12px;border:1px solid var(--border);border-radius:14px;background:rgba(255,255,255,.03);overflow-wrap:anywhere}
-.contact-detail span{font-size:22px}
-.contact-detail strong{display:block;font-size:13px;margin-bottom:5px}
-.contact-detail small{color:var(--muted);font-size:12px;overflow-wrap:anywhere}
-.contact-form{padding:28px;border:1px solid var(--border);border-radius:22px;background:linear-gradient(145deg,#19183c,#101027)}
-.contact-form h3{font-size:23px;margin-bottom:23px}
-.form-group{margin-bottom:17px}
-.form-group label{display:block;font-size:13px;margin-bottom:9px;color:#e0dcf1}
-.form-group input,.form-group textarea,.form-group select{width:100%;padding:14px;background:#090a20;border:1px solid rgba(255,255,255,.13);border-radius:10px;outline:none;color:white;font-family:inherit;font-size:14px}
-.form-group input:focus,.form-group textarea:focus,.form-group select:focus{border-color:#9852ff}
-.form-group textarea{min-height:120px;resize:vertical}
-.form-group select option{background:#10102b}
-.contact-form button{width:100%}
-.form-note{color:var(--muted);font-size:11px;line-height:1.6;margin-top:13px}
-
-footer{background:#070817;border-top:1px solid var(--border);padding:40px 0 25px}
-.footer-content{display:flex;justify-content:space-between;align-items:center;gap:25px;flex-wrap:wrap}
-.footer-brand p{color:var(--muted);font-size:12px;margin-top:12px}
-.footer-links{display:flex;gap:20px;flex-wrap:wrap}
-.footer-links a{font-size:12px;color:var(--muted)}
-.footer-links a:hover{color:#c58aff}
-.copyright{border-top:1px solid var(--border);margin-top:30px;padding-top:22px;text-align:center;color:#8988a7;font-size:11px}
-.whatsapp-float{position:fixed;right:22px;bottom:22px;z-index:99;width:56px;height:56px;border-radius:50%;display:grid;place-items:center;background:#20c66b;color:white;font-size:27px;box-shadow:0 8px 25px rgba(0,0,0,.4)}
-
-@media(max-width:950px){
-.nav-links{gap:13px}
-.nav-links a{font-size:12px}
-.navbar>.primary-btn{padding:11px 14px}
-.hero-grid{grid-template-columns:1fr 1fr}
-.services-grid,.portfolio-grid,.pricing-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
-}
-@media(max-width:760px){
-section{padding:65px 0}
-.navbar{min-height:70px}
-.logo{font-size:17px}
-.menu-btn{display:block}
-.navbar>.primary-btn{display:none}
-.nav-links{display:none;position:absolute;top:70px;left:0;width:100%;padding:22px 5%;background:#10102b;border-bottom:1px solid var(--border);flex-direction:column;align-items:flex-start;gap:20px}
-.nav-links.active{display:flex}
-.hero{padding-top:60px}
-.hero-grid,.about-grid,.contact-grid{grid-template-columns:1fr;gap:30px}
-.hero h1{font-size:clamp(42px,11vw,62px)}
-.hero-visual{min-height:280px}
-.code-card{transform:none}
-.features-row{grid-template-columns:repeat(2,minmax(0,1fr));gap:22px 12px}
-.feature{gap:9px}
-.feature-icon{width:42px;height:42px}
-.feature strong{font-size:12px}
-.feature span{font-size:10px}
-.section-heading h2{font-size:30px}
-.services-grid,.portfolio-grid,.pricing-grid{grid-template-columns:1fr}
-.about-visual{min-height:260px}
-.big-n{font-size:110px}
-.footer-content{flex-direction:column;align-items:flex-start}
-.footer-links{gap:15px}
-.contact-form{padding:22px}
-}
-@media(max-width:380px){
-.features-row{grid-template-columns:1fr}
-.hero-buttons a{width:100%;text-align:center}
-.about-list{grid-template-columns:1fr}
-}
-</style>
-
 <section class="portfolio-section" id="portfolio">
 <div class="container">
 <div class="section-heading">
@@ -280,6 +379,7 @@ section{padding:65px 0}
 
 <div class="portfolio-grid">
 
+<!-- GRAND PLATE -->
 <div class="project-card">
 <div class="project-image">
 <div class="project-preview restaurant-preview">
@@ -297,13 +397,15 @@ section{padding:65px 0}
 </div>
 </div>
 
+<!-- ELITE ESTATES -->
 <div class="project-card">
 <div class="project-image">
-<div class="project-preview">
+<div class="project-preview estate-preview">
 <div class="preview-bar"></div>
 <div class="preview-line"></div>
 <div class="preview-line short"></div>
 <div class="preview-line"></div>
+<div class="restaurant-name">ELITE ESTATES</div>
 </div>
 </div>
 <div class="project-info">
@@ -314,6 +416,26 @@ section{padding:65px 0}
 </div>
 </div>
 
+<!-- NOVAMART -->
+<div class="project-card">
+<div class="project-image">
+<div class="project-preview nova-preview">
+<div class="preview-bar"></div>
+<div class="preview-line"></div>
+<div class="preview-line short"></div>
+<div class="preview-line"></div>
+<div class="restaurant-name" style="color:#93c5fd">NOVAMART</div>
+</div>
+</div>
+<div class="project-info">
+<span class="project-type">LIVE DEMO PROJECT</span>
+<h3>NOVAMART E-COMMERCE</h3>
+<p>Modern online shopping website featuring product categories, featured products, add-to-cart functionality and responsive design.</p>
+<a class="project-link" href="https://trustedbundleseller-cmyk.github.io/novamart-store/" target="_blank" rel="noopener noreferrer">View Live Demo →</a>
+</div>
+</div>
+
+<!-- CLEANING COMPANY -->
 <div class="project-card">
 <div class="project-image">
 <div class="project-preview">
@@ -446,6 +568,7 @@ section{padding:65px 0}
 <option>Landing Page</option>
 <option>Portfolio Website</option>
 <option>Website Redesign</option>
+<option>E-Commerce Website</option>
 <option>Other Project</option>
 </select>
 </div>
