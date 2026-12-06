@@ -4,9 +4,8 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-<meta name="description" content="NEXORA WEB STUDIO builds modern, responsive and professional websites for businesses worldwide.">
-<meta name="keywords" content="web design, website development, business website, ecommerce website, NEXORA WEB STUDIO">
+<meta name="description" content="NEXORA WEB STUDIO creates modern, responsive and professional websites for businesses worldwide.">
+<meta name="keywords" content="website design, web development, business website, ecommerce website">
 <meta name="author" content="NEXORA WEB STUDIO">
 
 <title>NEXORA WEB STUDIO | Websites That Grow Your Business</title>
@@ -19,7 +18,6 @@
 :root{
   --bg:#080b18;
   --surface:#10162a;
-  --surface2:#151d35;
   --text:#f7f8ff;
   --muted:#a7b0ca;
   --primary:#7767ff;
@@ -56,11 +54,6 @@ button,input,textarea,select{
   font:inherit;
 }
 
-img{
-  max-width:100%;
-  display:block;
-}
-
 .container{
   width:min(1140px,92%);
   margin:auto;
@@ -95,7 +88,6 @@ img{
 
 .section-heading p{
   color:var(--muted);
-  font-size:16px;
 }
 
 .gradient-text{
@@ -126,7 +118,6 @@ img{
 
 .btn-primary:hover{
   transform:translateY(-3px);
-  box-shadow:0 12px 35px rgba(119,103,255,.35);
 }
 
 .btn-outline{
@@ -152,13 +143,15 @@ img{
   border-color:rgba(119,103,255,.5);
 }
 
+/* NAVIGATION */
+
 header{
   position:fixed;
   top:0;
   left:0;
   width:100%;
   z-index:1000;
-  background:rgba(8,11,24,.88);
+  background:rgba(8,11,24,.92);
   backdrop-filter:blur(18px);
   border-bottom:1px solid var(--border);
 }
@@ -175,7 +168,6 @@ header{
   font-family:'Space Grotesk',sans-serif;
   font-size:23px;
   font-weight:800;
-  letter-spacing:1px;
 }
 
 .logo span{
@@ -185,14 +177,13 @@ header{
 .nav-links{
   display:flex;
   align-items:center;
-  gap:26px;
+  gap:22px;
 }
 
 .nav-links a{
   color:var(--muted);
   font-size:14px;
   font-weight:600;
-  transition:.3s;
 }
 
 .nav-links a:hover{
@@ -201,16 +192,15 @@ header{
 
 .menu-toggle{
   display:none;
-  border:1px solid var(--border);
   background:var(--surface);
+  border:1px solid var(--border);
   color:white;
   padding:8px 12px;
   border-radius:8px;
   font-size:22px;
-  cursor:pointer;
 }
 
-/* PREMIUM HERO */
+/* HERO */
 
 .hero{
   min-height:760px;
@@ -231,19 +221,6 @@ header{
   filter:blur(110px);
   top:40px;
   right:-160px;
-  pointer-events:none;
-}
-
-.hero::after{
-  content:"";
-  position:absolute;
-  width:350px;
-  height:350px;
-  border-radius:50%;
-  background:rgba(32,217,255,.10);
-  filter:blur(100px);
-  bottom:0;
-  left:-120px;
   pointer-events:none;
 }
 
@@ -271,7 +248,6 @@ header{
   height:8px;
   border-radius:50%;
   background:#36e6a0;
-  box-shadow:0 0 12px #36e6a0;
 }
 
 .hero h1{
@@ -315,8 +291,6 @@ header{
   display:flex;
   align-items:center;
   justify-content:center;
-  position:relative;
-  overflow:hidden;
   background:
     radial-gradient(circle at 30% 30%,rgba(119,103,255,.28),transparent 45%),
     linear-gradient(145deg,#171d3b,#0d1326);
@@ -402,7 +376,7 @@ header{
   font-size:14px;
 }
 
-/* WORK PROCESS */
+/* PROCESS */
 
 .process-grid{
   display:grid;
@@ -412,7 +386,6 @@ header{
 
 .process-card{
   padding:27px 20px;
-  position:relative;
 }
 
 .process-number{
@@ -433,44 +406,21 @@ header{
   font-size:14px;
 }
 
+/* RESPONSIVE BASE */
+
 @media(max-width:900px){
-  .nav-links{
-    gap:15px;
-  }
-
-  .nav-links a{
-    font-size:13px;
-  }
-
-  .services-grid{
-    grid-template-columns:repeat(2,1fr);
-  }
-
-  .process-grid{
-    grid-template-columns:repeat(2,1fr);
-  }
-
-  .about-grid{
-    gap:30px;
-  }
+  .nav-links{gap:12px}
+  .nav-links a{font-size:12px}
+  .services-grid{grid-template-columns:repeat(2,1fr)}
+  .process-grid{grid-template-columns:repeat(2,1fr)}
+  .about-grid{gap:30px}
 }
 
 @media(max-width:700px){
-  .section{
-    padding:75px 0;
-  }
-
-  .navbar{
-    min-height:68px;
-  }
-
-  .menu-toggle{
-    display:block;
-  }
-
-  .navbar>.btn{
-    display:none;
-  }
+  .section{padding:75px 0}
+  .navbar{min-height:68px}
+  .menu-toggle{display:block;cursor:pointer}
+  .navbar>.btn{display:none}
 
   .nav-links{
     display:none;
@@ -486,62 +436,21 @@ header{
     gap:19px;
   }
 
-  .nav-links.active{
-    display:flex;
-  }
-
-  .nav-links a{
-    font-size:15px;
-  }
-
-  .hero{
-    min-height:auto;
-    padding:135px 0 85px;
-  }
-
-  .hero h1{
-    letter-spacing:-1px;
-  }
-
-  .hero-description{
-    font-size:16px;
-  }
-
-  .about-grid{
-    grid-template-columns:1fr;
-  }
-
-  .about-visual{
-    min-height:260px;
-  }
-
-  .about-symbol{
-    font-size:75px;
-  }
+  .nav-links.active{display:flex}
+  .nav-links a{font-size:15px}
+  .hero{min-height:auto;padding:135px 0 85px}
+  .hero h1{letter-spacing:-1px}
+  .hero-description{font-size:16px}
+  .about-grid{grid-template-columns:1fr}
+  .about-visual{min-height:260px}
+  .about-symbol{font-size:75px}
 }
 
 @media(max-width:480px){
-  .logo{
-    font-size:19px;
-  }
-
-  .services-grid,
-  .process-grid,
-  .feature-list{
-    grid-template-columns:1fr;
-  }
-
-  .hero-buttons{
-    flex-direction:column;
-  }
-
-  .hero-buttons .btn{
-    width:100%;
-  }
-
-  .section-heading{
-    margin-bottom:38px;
-  }
+  .logo{font-size:19px}
+  .services-grid,.process-grid,.feature-list{grid-template-columns:1fr}
+  .hero-buttons{flex-direction:column}
+  .hero-buttons .btn{width:100%}
 }
 </style>
 </head>
@@ -550,10 +459,7 @@ header{
 
 <header>
   <div class="container navbar">
-
-    <a href="#home" class="logo">
-      NEXORA<span>.</span>
-    </a>
+    <a href="#home" class="logo">NEXORA<span>.</span></a>
 
     <nav class="nav-links" id="navLinks">
       <a href="#home">Home</a>
@@ -566,17 +472,15 @@ header{
     </nav>
 
     <a href="#contact" class="btn btn-primary">Start a Project →</a>
-
     <button class="menu-toggle" id="menuToggle"
       aria-label="Open navigation menu"
       aria-expanded="false">☰</button>
-
   </div>
 </header>
 
-<!-- 1. PREMIUM HERO SECTION -->
-
 <main>
+
+<!-- 1. PREMIUM HERO -->
 
 <section class="hero" id="home">
   <div class="container">
@@ -599,13 +503,8 @@ header{
       </p>
 
       <div class="hero-buttons">
-        <a href="#contact" class="btn btn-primary">
-          Start Your Project →
-        </a>
-
-        <a href="#portfolio" class="btn btn-outline">
-          Explore Our Work ↗
-        </a>
+        <a href="#contact" class="btn btn-primary">Start Your Project →</a>
+        <a href="#portfolio" class="btn btn-outline">Explore Our Work ↗</a>
       </div>
 
       <p class="hero-note">
@@ -620,7 +519,6 @@ header{
 
 <section class="section" id="about">
   <div class="container">
-
     <div class="about-grid">
 
       <div class="about-visual">
@@ -628,7 +526,6 @@ header{
       </div>
 
       <div class="about-content">
-
         <span class="eyebrow">About NEXORA</span>
 
         <h2>
@@ -654,7 +551,6 @@ header{
           <div class="feature"><span>✓</span> SEO-Friendly Structure</div>
           <div class="feature"><span>✓</span> Clear Communication</div>
         </div>
-
       </div>
 
     </div>
@@ -669,10 +565,7 @@ header{
     <div class="section-heading">
       <span class="eyebrow">What We Do</span>
       <h2>Our <span class="gradient-text">Professional Services</span></h2>
-      <p>
-        Everything you need to build a strong and professional
-        online presence for your business.
-      </p>
+      <p>Everything you need to build a strong online presence.</p>
     </div>
 
     <div class="services-grid">
@@ -680,55 +573,37 @@ header{
       <div class="card service-card">
         <div class="service-icon">🌐</div>
         <h3>Business Websites</h3>
-        <p>
-          Professional websites that introduce your business,
-          showcase your services and help customers contact you.
-        </p>
+        <p>Professional websites that introduce your business, showcase your services and help customers contact you.</p>
       </div>
 
       <div class="card service-card">
         <div class="service-icon">🛒</div>
         <h3>E-Commerce Websites</h3>
-        <p>
-          Modern online store designs to display products,
-          organize categories and create a smooth shopping experience.
-        </p>
+        <p>Modern online store designs to display products, organize categories and create a smooth shopping experience.</p>
       </div>
 
       <div class="card service-card">
         <div class="service-icon">🚀</div>
         <h3>Landing Pages</h3>
-        <p>
-          Focused landing pages designed to present your offer
-          and encourage visitors to take action.
-        </p>
+        <p>Focused landing pages designed to present your offer and encourage visitors to take action.</p>
       </div>
 
       <div class="card service-card">
         <div class="service-icon">🎨</div>
         <h3>Website Redesign</h3>
-        <p>
-          Give your existing website a fresh, modern look
-          with improved layout and user experience.
-        </p>
+        <p>Give your existing website a fresh, modern look with improved layout and user experience.</p>
       </div>
 
       <div class="card service-card">
         <div class="service-icon">⚙️</div>
         <h3>Website Maintenance</h3>
-        <p>
-          Website content updates, layout improvements
-          and ongoing maintenance support.
-        </p>
+        <p>Website content updates, layout improvements and ongoing maintenance support.</p>
       </div>
 
       <div class="card service-card">
         <div class="service-icon">📱</div>
         <h3>Responsive Development</h3>
-        <p>
-          Website layouts designed to adapt smoothly
-          to mobile phones, tablets and desktop screens.
-        </p>
+        <p>Website layouts designed to adapt smoothly to mobile phones, tablets and desktop screens.</p>
       </div>
 
     </div>
@@ -743,10 +618,7 @@ header{
     <div class="section-heading">
       <span class="eyebrow">How We Work</span>
       <h2>Our <span class="gradient-text">Work Process</span></h2>
-      <p>
-        A simple and transparent process from your first idea
-        to your finished website.
-      </p>
+      <p>A simple and transparent process from your first idea to your finished website.</p>
     </div>
 
     <div class="process-grid">
@@ -754,61 +626,56 @@ header{
       <div class="card process-card">
         <div class="process-number">01</div>
         <h3>Discovery</h3>
-        <p>
-          We understand your business, goals, audience
-          and website requirements.
-        </p>
+        <p>We understand your business, goals, audience and website requirements.</p>
       </div>
 
       <div class="card process-card">
         <div class="process-number">02</div>
         <h3>Design</h3>
-        <p>
-          We plan the layout, visual style and user experience
-          for your website.
-        </p>
+        <p>We plan the layout, visual style and user experience for your website.</p>
       </div>
 
       <div class="card process-card">
         <div class="process-number">03</div>
         <h3>Development</h3>
-        <p>
-          We build your website with responsive layouts
-          and functional website features.
-        </p>
+        <p>We build your website with responsive layouts and functional website features.</p>
       </div>
 
       <div class="card process-card">
         <div class="process-number">04</div>
         <h3>Delivery</h3>
-        <p>
-          We review the finished website and prepare it
-          for launch after your approval.
-        </p>
+        <p>We review the finished website and prepare it for launch after your approval.</p>
       </div>
 
     </div>
   </div>
 </section>
 </main>
-<!-- 3. ANIMATED STATISTICS -->
+<!-- STATISTICS WITH FIXED NUMBERS -->
 
-<section class="stats-section">
+<section class="section" id="stats">
   <div class="container">
+
+    <div class="section-heading">
+      <span class="eyebrow">NEXORA AT A GLANCE</span>
+      <h2>Small Studio. <span class="gradient-text">Big Ideas.</span></h2>
+      <p>Explore our current demo portfolio, service options and development approach.</p>
+    </div>
+
     <div class="stats-grid">
 
       <div class="stat-card">
-        <div class="stat-number" data-target="3">0</div>
+        <div class="stat-number">03</div>
         <p>Live Demo Projects</p>
       </div>
 
       <div class="stat-card">
-        <div class="stat-number" data-target="6">0</div>
+        <div class="stat-number">06</div>
         <p>Website Service Options</p>
       </div>
 
       <div class="stat-card">
-        <div class="stat-number" data-target="4">0</div>
+        <div class="stat-number">04</div>
         <p>Development Stages</p>
       </div>
 
@@ -818,13 +685,14 @@ header{
       </div>
 
     </div>
+
     <p class="stats-note">
-      Current studio portfolio and service information.
-      Project counts reflect demo projects, not completed client projects.
+      Portfolio figures represent demo projects and studio service information,
+      not completed client projects.
     </p>
+
   </div>
 </section>
-
 
 <!-- 2. LIVE DEMO PORTFOLIO -->
 
@@ -833,114 +701,70 @@ header{
 
     <div class="section-heading">
       <span class="eyebrow">Selected Work</span>
-      <h2>Explore Our <span class="gradient-text">Portfolio</span></h2>
-      <p>
-        Explore our website demo projects and discover
-        different styles of digital experiences.
-      </p>
+      <h2>Explore Our <span class="gradient-text">Demo Projects</span></h2>
+      <p>Preview sample website concepts created to demonstrate our design and development capabilities.</p>
     </div>
 
     <div class="portfolio-grid">
 
-      <!-- GRAND PLATE -->
-
-      <article class="card portfolio-card">
+      <div class="card portfolio-card">
         <div class="portfolio-preview restaurant-preview">
           <div class="preview-label">RESTAURANT WEBSITE</div>
-          <div class="preview-title">THE GRAND PLATE</div>
-          <div class="preview-subtitle">
-            Fine Dining. Unforgettable Moments.
-          </div>
-          <div class="preview-decoration">✦</div>
+          <div class="preview-title">THE GRAND<br>PLATE</div>
+          <div class="preview-subtitle">Fine Dining. Unforgettable Moments.</div>
         </div>
 
         <div class="portfolio-info">
-          <span class="project-category">Restaurant & Hospitality</span>
-          <h3>THE GRAND PLATE</h3>
-          <p>
-            An elegant restaurant website concept featuring
-            dining information, menu presentation and booking.
-          </p>
-          <a
-            href="https://trustedbundleseller-cmyk.github.io/grand-plate-restaurant/"
-            target="_blank"
-            rel="noopener noreferrer"
-            class="portfolio-link">
+          <span class="portfolio-category">Restaurant & Hospitality</span>
+          <h3>The Grand Plate</h3>
+          <p>Elegant restaurant website concept with menu, gallery and table reservation sections.</p>
+          <a href="https://trustedbundleseller-cmyk.github.io/grand-plate-restaurant/"
+             target="_blank" rel="noopener noreferrer" class="portfolio-link">
             View Live Demo ↗
           </a>
         </div>
-      </article>
+      </div>
 
-
-      <!-- ELITE ESTATES -->
-
-      <article class="card portfolio-card">
+      <div class="card portfolio-card">
         <div class="portfolio-preview estate-preview">
           <div class="preview-label">REAL ESTATE WEBSITE</div>
-          <div class="preview-title">ELITE ESTATES</div>
-          <div class="preview-subtitle">
-            Find Your Perfect Property.
-          </div>
-          <div class="preview-decoration">⌂</div>
+          <div class="preview-title">ELITE<br>ESTATES</div>
+          <div class="preview-subtitle">Find Your Perfect Property.</div>
         </div>
 
         <div class="portfolio-info">
-          <span class="project-category">Real Estate</span>
-          <h3>ELITE ESTATES</h3>
-          <p>
-            A premium property website concept for showcasing
-            property listings and customer enquiries.
-          </p>
-          <a
-            href="https://trustedbundleseller-cmyk.github.io/elite-estates/"
-            target="_blank"
-            rel="noopener noreferrer"
-            class="portfolio-link">
+          <span class="portfolio-category">Real Estate</span>
+          <h3>Elite Estates</h3>
+          <p>Premium real estate website concept for showcasing properties and generating enquiries.</p>
+          <a href="https://trustedbundleseller-cmyk.github.io/elite-estates/"
+             target="_blank" rel="noopener noreferrer" class="portfolio-link">
             View Live Demo ↗
           </a>
         </div>
-      </article>
+      </div>
 
-
-      <!-- NOVAMART -->
-
-      <article class="card portfolio-card">
-        <div class="portfolio-preview mart-preview">
-          <div class="preview-label">E-COMMERCE WEBSITE</div>
-          <div class="preview-title">NOVAMART</div>
-          <div class="preview-subtitle">
-            Everything You Need, In One Place.
-          </div>
-          <div class="preview-decoration">✧</div>
+      <div class="card portfolio-card">
+        <div class="portfolio-preview store-preview">
+          <div class="preview-label">ONLINE STORE WEBSITE</div>
+          <div class="preview-title">NOVA<br>MART</div>
+          <div class="preview-subtitle">Shop Smarter. Live Better.</div>
         </div>
 
         <div class="portfolio-info">
-          <span class="project-category">Online Shopping</span>
-          <h3>NOVAMART</h3>
-          <p>
-            A modern online store demo with product categories,
-            shopping cart interface and product showcases.
-          </p>
-          <a
-            href="https://trustedbundleseller-cmyk.github.io/novamart-store/"
-            target="_blank"
-            rel="noopener noreferrer"
-            class="portfolio-link">
+          <span class="portfolio-category">E-Commerce</span>
+          <h3>NovaMart</h3>
+          <p>Modern online shopping website concept with product-focused sections and store layout.</p>
+          <a href="https://trustedbundleseller-cmyk.github.io/novamart-store/"
+             target="_blank" rel="noopener noreferrer" class="portfolio-link">
             View Live Demo ↗
           </a>
         </div>
-      </article>
+      </div>
 
     </div>
 
-    <p class="portfolio-disclaimer">
-      These are demonstration website projects created to
-      showcase design and development capabilities.
-    </p>
-
   </div>
 </section>
-
 
 <!-- 6. CLEAR PRICING -->
 
@@ -950,209 +774,156 @@ header{
     <div class="section-heading">
       <span class="eyebrow">Simple Pricing</span>
       <h2>Choose Your <span class="gradient-text">Website Package</span></h2>
-      <p>
-        Example starting packages. Final pricing depends on
-        project requirements and agreed features.
-      </p>
+      <p>Starting prices for selected website projects. Final pricing depends on your requirements.</p>
     </div>
 
     <div class="pricing-grid">
 
-      <!-- BASIC -->
-
       <div class="card pricing-card">
         <span class="pricing-label">STARTER</span>
-        <h3>Basic</h3>
-        <p class="pricing-description">
-          Perfect for individuals and small businesses.
-        </p>
+        <h3>Basic Website</h3>
+        <div class="price">$79<span> / starting</span></div>
 
-        <div class="price">
-          <span>$79</span>
-          <small>Starting from</small>
-        </div>
+        <p class="pricing-description">For individuals and small businesses starting online.</p>
 
         <ul class="pricing-features">
-          <li>✓ Up to 3 Pages</li>
-          <li>✓ Responsive Design</li>
-          <li>✓ Contact Section</li>
-          <li>✓ Basic SEO Structure</li>
-          <li>✓ Social Media Links</li>
-          <li>✓ 1 Revision Round</li>
+          <li>✓ Up to 3 website sections/pages</li>
+          <li>✓ Responsive layout</li>
+          <li>✓ Contact information</li>
+          <li>✓ Basic SEO structure</li>
+          <li>✓ One revision round</li>
         </ul>
 
-        <a href="#contact" class="btn btn-outline pricing-btn">
-          Choose Basic
-        </a>
+        <a href="#contact" class="btn btn-outline pricing-button">Get Started</a>
       </div>
-
-
-      <!-- BUSINESS -->
 
       <div class="card pricing-card featured-price">
-        <div class="popular-badge">POPULAR CHOICE</div>
-        <span class="pricing-label">GROWTH</span>
-        <h3>Business</h3>
-        <p class="pricing-description">
-          For growing businesses building their online presence.
-        </p>
+        <span class="pricing-badge">POPULAR</span>
+        <span class="pricing-label">PROFESSIONAL</span>
+        <h3>Business Website</h3>
+        <div class="price">$179<span> / starting</span></div>
 
-        <div class="price">
-          <span>$179</span>
-          <small>Starting from</small>
-        </div>
+        <p class="pricing-description">For growing businesses that need a stronger online presence.</p>
 
         <ul class="pricing-features">
-          <li>✓ Up to 6 Pages</li>
-          <li>✓ Premium Responsive Design</li>
-          <li>✓ Contact Form Interface</li>
-          <li>✓ SEO-Friendly Structure</li>
-          <li>✓ WhatsApp Integration</li>
-          <li>✓ 2 Revision Rounds</li>
+          <li>✓ Up to 6 website sections/pages</li>
+          <li>✓ Custom modern design</li>
+          <li>✓ Responsive layout</li>
+          <li>✓ Contact form setup</li>
+          <li>✓ SEO-friendly structure</li>
+          <li>✓ Two revision rounds</li>
         </ul>
 
-        <a href="#contact" class="btn btn-primary pricing-btn">
-          Choose Business
-        </a>
+        <a href="#contact" class="btn btn-primary pricing-button">Choose Package →</a>
       </div>
 
-
-      <!-- PREMIUM -->
-
       <div class="card pricing-card">
-        <span class="pricing-label">ADVANCED</span>
-        <h3>Premium</h3>
-        <p class="pricing-description">
-          For brands that need a larger website experience.
-        </p>
+        <span class="pricing-label">CUSTOM</span>
+        <h3>Advanced Website</h3>
+        <div class="price">Custom</div>
 
-        <div class="price">
-          <span>Custom</span>
-          <small>Project quotation</small>
-        </div>
+        <p class="pricing-description">For e-commerce, advanced features and special requirements.</p>
 
         <ul class="pricing-features">
-          <li>✓ Custom Page Count</li>
-          <li>✓ Advanced UI Design</li>
-          <li>✓ E-Commerce UI Options</li>
-          <li>✓ Custom Features</li>
-          <li>✓ SEO-Friendly Structure</li>
-          <li>✓ Project-Based Support</li>
+          <li>✓ Custom project scope</li>
+          <li>✓ Advanced functionality</li>
+          <li>✓ Custom design</li>
+          <li>✓ Feature-based development</li>
+          <li>✓ Custom quotation</li>
         </ul>
 
-        <a href="#contact" class="btn btn-outline pricing-btn">
-          Get a Quote
-        </a>
+        <a href="#contact" class="btn btn-outline pricing-button">Request a Quote</a>
       </div>
 
     </div>
 
     <p class="pricing-note">
-      Prices are illustrative starting prices in USD.
-      Hosting, domain, paid services and advanced integrations
-      may require separate charges. Final scope and price
-      will be confirmed before work begins.
+      Prices are indicative starting prices in USD, not fixed quotations.
+      Domain, hosting, paid tools and third-party services may cost extra.
     </p>
 
   </div>
 </section>
 
+<!-- 7. TESTIMONIALS / TRUST -->
 
-<!-- 7. CLIENT TESTIMONIALS -->
-
-<section class="section" id="testimonials">
+<section class="section" id="why-us">
   <div class="container">
 
     <div class="section-heading">
-      <span class="eyebrow">Client Feedback</span>
-      <h2>Built on <span class="gradient-text">Trust & Quality</span></h2>
-      <p>
-        We believe every successful project starts with
-        clear communication and a great working relationship.
-      </p>
+      <span class="eyebrow">Why Choose Us</span>
+      <h2>A Better Way to <span class="gradient-text">Build Online.</span></h2>
+      <p>Our focus is on clear communication, practical design and a smooth project experience.</p>
     </div>
 
-    <div class="testimonial-grid">
+    <div class="trust-grid">
 
-      <div class="card testimonial-card">
-        <div class="testimonial-icon">“</div>
-        <h3>Your Experience Matters</h3>
-        <p>
-          We focus on understanding your requirements,
-          sharing progress and delivering work based on
-          the agreed project scope.
-        </p>
-        <span class="testimonial-status">
-          Client feedback will be published here after
-          verified projects.
-        </span>
+      <div class="card trust-card">
+        <div class="trust-icon">💡</div>
+        <h3>Creative Ideas</h3>
+        <p>We aim to create clean and memorable website experiences that reflect your business.</p>
       </div>
 
-      <div class="card testimonial-card">
-        <div class="testimonial-icon">✦</div>
-        <h3>Quality Comes First</h3>
-        <p>
-          Our goal is to create websites that look professional,
-          work across screen sizes and make it easier for
-          visitors to understand your business.
-        </p>
-        <span class="testimonial-status">
-          Studio commitment
-        </span>
+      <div class="card trust-card">
+        <div class="trust-icon">📱</div>
+        <h3>Mobile First</h3>
+        <p>Layouts are designed to work across mobile phones, tablets and desktop screens.</p>
+      </div>
+
+      <div class="card trust-card">
+        <div class="trust-icon">🤝</div>
+        <h3>Clear Communication</h3>
+        <p>We discuss requirements, project scope and delivery expectations before starting work.</p>
       </div>
 
     </div>
 
-    <p class="testimonial-note">
-      No fabricated client reviews or ratings.
-      Verified testimonials will be added with permission.
-    </p>
+    <div class="honest-note">
+      <strong>Our promise:</strong>
+      We show real demo projects and honest project information.
+      Client testimonials will be added only after receiving genuine client feedback.
+    </div>
 
   </div>
 </section>
-
 
 <style>
 /* STATISTICS */
 
-.stats-section{
-  padding:45px 0;
-  background:linear-gradient(90deg,rgba(119,103,255,.09),rgba(32,217,255,.06));
-  border-top:1px solid var(--border);
-  border-bottom:1px solid var(--border);
-}
-
 .stats-grid{
   display:grid;
   grid-template-columns:repeat(4,1fr);
-  gap:20px;
-  text-align:center;
+  gap:18px;
 }
 
 .stat-card{
-  padding:18px 10px;
+  background:linear-gradient(145deg,#141b35,#0d1326);
+  border:1px solid var(--border);
+  border-radius:15px;
+  padding:30px 15px;
+  text-align:center;
 }
 
 .stat-number{
   font-family:'Space Grotesk',sans-serif;
-  font-size:clamp(25px,4vw,38px);
+  font-size:clamp(28px,4vw,42px);
   font-weight:800;
+  line-height:1.2;
   color:var(--secondary);
-  margin-bottom:5px;
+  margin-bottom:10px;
 }
 
 .stat-card p{
   color:var(--muted);
-  font-size:14px;
+  font-size:13px;
 }
 
-.stats-note{
+.stats-note,.pricing-note{
   text-align:center;
-  color:#8792b0;
+  color:#8994b1;
   font-size:12px;
-  margin-top:18px;
+  margin-top:22px;
 }
-
 
 /* PORTFOLIO */
 
@@ -1167,106 +938,80 @@ header{
 }
 
 .portfolio-preview{
-  height:220px;
-  padding:25px;
+  min-height:230px;
+  padding:28px;
   display:flex;
   flex-direction:column;
   justify-content:center;
   align-items:center;
   text-align:center;
-  position:relative;
-  overflow:hidden;
 }
 
 .restaurant-preview{
-  background:linear-gradient(135deg,#30251b,#775b31,#17120e);
+  background:linear-gradient(140deg,#332319,#a66a32);
 }
 
 .estate-preview{
-  background:linear-gradient(135deg,#13263c,#31516d,#101a2a);
+  background:linear-gradient(140deg,#101d36,#38658b);
 }
 
-.mart-preview{
-  background:linear-gradient(135deg,#241348,#513b91,#111a3a);
+.store-preview{
+  background:linear-gradient(140deg,#182b38,#267b83);
 }
 
 .preview-label{
   font-size:10px;
   letter-spacing:2px;
-  color:#dce5ff;
-  margin-bottom:12px;
-  position:relative;
-  z-index:1;
+  font-weight:800;
+  color:#ffffffc9;
+  margin-bottom:17px;
 }
 
 .preview-title{
   font-family:'Space Grotesk',sans-serif;
-  font-size:clamp(22px,3vw,30px);
+  font-size:39px;
   font-weight:800;
+  line-height:1;
   color:white;
-  position:relative;
-  z-index:1;
 }
 
 .preview-subtitle{
-  color:#e4e8f4;
   font-size:12px;
-  margin-top:8px;
-  position:relative;
-  z-index:1;
-}
-
-.preview-decoration{
-  position:absolute;
-  font-size:150px;
-  opacity:.08;
-  right:5px;
-  bottom:-40px;
+  margin-top:13px;
+  color:#ffffffd9;
 }
 
 .portfolio-info{
   padding:24px;
 }
 
-.project-category{
+.portfolio-category{
   color:var(--secondary);
   font-size:11px;
   text-transform:uppercase;
-  letter-spacing:1.2px;
   font-weight:800;
+  letter-spacing:1px;
 }
 
 .portfolio-info h3{
   font-family:'Space Grotesk',sans-serif;
   font-size:21px;
-  margin:8px 0 10px;
+  margin:9px 0;
 }
 
 .portfolio-info p{
   color:var(--muted);
   font-size:14px;
-  min-height:76px;
+  min-height:68px;
 }
 
 .portfolio-link{
   display:inline-block;
-  margin-top:18px;
   color:var(--secondary);
   font-weight:700;
   font-size:14px;
+  margin-top:16px;
 }
-
-.portfolio-link:hover{
-  color:white;
-}
-
-.portfolio-disclaimer{
-  text-align:center;
-  color:#8792b0;
-  font-size:12px;
-  margin-top:25px;
-}
-
 
 /* PRICING */
 
@@ -1278,10 +1023,9 @@ header{
 }
 
 .pricing-card{
-  padding:32px 25px;
+  padding:30px 25px;
   position:relative;
-  display:flex;
-  flex-direction:column;
+  overflow:hidden;
 }
 
 .featured-price{
@@ -1289,189 +1033,145 @@ header{
   box-shadow:0 0 35px rgba(119,103,255,.12);
 }
 
-.popular-badge{
-  position:absolute;
-  top:-1px;
-  right:18px;
-  background:var(--gradient);
-  padding:6px 12px;
-  border-radius:0 0 8px 8px;
-  font-size:10px;
-  font-weight:800;
-  letter-spacing:1px;
-}
-
 .pricing-label{
   color:var(--secondary);
-  font-size:11px;
-  font-weight:800;
+  font-size:12px;
   letter-spacing:2px;
+  font-weight:800;
 }
 
 .pricing-card h3{
   font-family:'Space Grotesk',sans-serif;
-  font-size:26px;
-  margin:10px 0;
+  font-size:22px;
+  margin:12px 0;
+}
+
+.price{
+  font-family:'Space Grotesk',sans-serif;
+  font-size:38px;
+  font-weight:800;
+  margin:12px 0;
+}
+
+.price span{
+  color:var(--muted);
+  font-size:13px;
+  font-weight:500;
 }
 
 .pricing-description{
   color:var(--muted);
   font-size:13px;
-  min-height:48px;
-}
-
-.price{
-  display:flex;
-  align-items:baseline;
-  gap:10px;
-  margin:25px 0;
-}
-
-.price span{
-  font-family:'Space Grotesk',sans-serif;
-  font-size:34px;
-  font-weight:800;
-}
-
-.price small{
-  color:var(--muted);
-  font-size:12px;
+  min-height:60px;
 }
 
 .pricing-features{
   list-style:none;
-  display:grid;
-  gap:13px;
-  margin-bottom:28px;
-  flex:1;
+  margin:23px 0;
 }
 
 .pricing-features li{
-  color:#d5dcef;
-  font-size:14px;
+  padding:9px 0;
+  border-bottom:1px solid var(--border);
+  color:#d9def1;
+  font-size:13px;
 }
 
-.pricing-btn{
+.pricing-button{
   width:100%;
+  margin-top:10px;
 }
 
-.pricing-note{
-  color:#8792b0;
-  font-size:12px;
-  text-align:center;
-  max-width:780px;
-  margin:25px auto 0;
+.pricing-badge{
+  position:absolute;
+  top:15px;
+  right:15px;
+  background:var(--primary);
+  color:white;
+  padding:5px 10px;
+  border-radius:20px;
+  font-size:10px;
+  font-weight:800;
 }
 
+/* TRUST */
 
-/* TESTIMONIALS */
-
-.testimonial-grid{
+.trust-grid{
   display:grid;
-  grid-template-columns:repeat(2,1fr);
+  grid-template-columns:repeat(3,1fr);
   gap:22px;
-  max-width:900px;
-  margin:auto;
 }
 
-.testimonial-card{
+.trust-card{
   padding:30px;
 }
 
-.testimonial-icon{
-  font-family:Georgia,serif;
-  font-size:48px;
-  line-height:1;
-  color:var(--primary);
-  margin-bottom:15px;
+.trust-icon{
+  font-size:30px;
+  margin-bottom:17px;
 }
 
-.testimonial-card h3{
+.trust-card h3{
   font-family:'Space Grotesk',sans-serif;
   font-size:20px;
-  margin-bottom:12px;
+  margin-bottom:10px;
 }
 
-.testimonial-card p{
+.trust-card p{
   color:var(--muted);
   font-size:14px;
-  margin-bottom:18px;
 }
 
-.testimonial-status{
-  display:block;
-  color:var(--secondary);
-  font-size:12px;
-  font-weight:700;
+.honest-note{
+  margin-top:28px;
+  padding:20px;
+  border:1px solid var(--border);
+  background:rgba(255,255,255,.035);
+  border-radius:12px;
+  color:var(--muted);
+  font-size:14px;
 }
 
-.testimonial-note{
-  color:#8792b0;
-  text-align:center;
-  font-size:12px;
-  margin-top:22px;
+.honest-note strong{
+  color:white;
 }
-
-
-/* RESPONSIVE */
 
 @media(max-width:900px){
-  .portfolio-grid,
-  .pricing-grid{
-    grid-template-columns:repeat(2,1fr);
-  }
-
-  .stats-grid{
-    grid-template-columns:repeat(2,1fr);
-  }
+  .portfolio-grid,.pricing-grid{grid-template-columns:repeat(2,1fr)}
+  .stats-grid{grid-template-columns:repeat(2,1fr)}
+  .trust-grid{grid-template-columns:1fr 1fr}
 }
 
 @media(max-width:600px){
-  .portfolio-grid,
-  .pricing-grid,
-  .testimonial-grid{
-    grid-template-columns:1fr;
-  }
-
-  .stats-grid{
-    grid-template-columns:repeat(2,1fr);
-    gap:8px;
-  }
-
-  .portfolio-preview{
-    height:200px;
-  }
+  .portfolio-grid,.pricing-grid,.trust-grid{grid-template-columns:1fr}
+  .stats-grid{grid-template-columns:repeat(2,1fr)}
+  .pricing-card{padding:25px 20px}
 }
 </style>
 <!-- 8. PROFESSIONAL CONTACT FORM -->
 
-<section class="section contact-section" id="contact">
+<section class="section" id="contact">
   <div class="container">
 
     <div class="section-heading">
       <span class="eyebrow">Let's Work Together</span>
       <h2>Have a Project in <span class="gradient-text">Mind?</span></h2>
-      <p>
-        Tell us about your idea. Let's discuss how we can
-        build a professional website for your business.
-      </p>
+      <p>Tell us about your idea. Let's discuss how we can build your online presence.</p>
     </div>
 
     <div class="contact-grid">
 
       <div class="contact-info">
-
-        <h3>Let's Create Something Amazing.</h3>
-
+        <h3>Let's Create Something Great.</h3>
         <p>
-          Whether you need a business website, online store
-          or landing page, we're ready to discuss your project.
+          Whether you need a business website, online store or
+          landing page, get in touch with NEXORA WEB STUDIO.
         </p>
 
         <div class="contact-item">
-          <span class="contact-icon">✉</span>
+          <span>✉️</span>
           <div>
-            <small>Email Us</small>
+            <small>Email</small>
             <a href="mailto:nexorawebstudiooo@gmail.com">
               nexorawebstudiooo@gmail.com
             </a>
@@ -1479,7 +1179,7 @@ header{
         </div>
 
         <div class="contact-item">
-          <span class="contact-icon">☏</span>
+          <span>📱</span>
           <div>
             <small>WhatsApp</small>
             <a href="https://wa.me/919108868022"
@@ -1490,115 +1190,84 @@ header{
         </div>
 
         <div class="contact-item">
-          <span class="contact-icon">🌍</span>
+          <span>🌍</span>
           <div>
-            <small>Service Area</small>
-            <strong>Worldwide — Remote Projects</strong>
+            <small>Availability</small>
+            <strong>Worldwide Projects</strong>
           </div>
-        </div>
-
-        <div class="contact-highlight">
-          <strong>Have a quick question?</strong>
-          <p>Connect with us directly on WhatsApp.</p>
-          <a href="https://wa.me/919108868022"
-             target="_blank" rel="noopener noreferrer"
-             class="btn btn-primary">
-            Chat on WhatsApp →
-          </a>
         </div>
 
       </div>
 
-
-      <form class="contact-form card" id="projectForm">
+      <form class="contact-form" id="contactForm">
 
         <div class="form-row">
-
           <div class="form-group">
             <label for="clientName">Your Name *</label>
-            <input
-              type="text"
-              id="clientName"
-              name="name"
-              placeholder="Enter your name"
-              required
-              maxlength="80">
+            <input type="text" id="clientName" name="name"
+              placeholder="Enter your name" required>
           </div>
 
           <div class="form-group">
             <label for="clientEmail">Email Address *</label>
-            <input
-              type="email"
-              id="clientEmail"
-              name="email"
-              placeholder="you@example.com"
-              required
-              maxlength="120">
+            <input type="email" id="clientEmail" name="email"
+              placeholder="you@example.com" required>
           </div>
-
         </div>
 
         <div class="form-row">
-
           <div class="form-group">
-            <label for="clientCountry">Country *</label>
-            <input
-              type="text"
-              id="clientCountry"
-              name="country"
-              placeholder="Your country"
-              required
-              maxlength="60">
+            <label for="clientCountry">Country</label>
+            <input type="text" id="clientCountry" name="country"
+              placeholder="Your country">
           </div>
 
           <div class="form-group">
             <label for="websiteType">Website Type *</label>
-            <select id="websiteType" name="websiteType" required>
+            <select id="websiteType" name="website" required>
               <option value="">Select website type</option>
               <option>Business Website</option>
               <option>E-Commerce Website</option>
               <option>Landing Page</option>
               <option>Portfolio Website</option>
+              <option>Restaurant Website</option>
+              <option>Real Estate Website</option>
               <option>Website Redesign</option>
-              <option>Website Maintenance</option>
               <option>Other</option>
             </select>
           </div>
-
         </div>
 
         <div class="form-group">
-          <label for="projectBudget">Project Budget *</label>
-          <select id="projectBudget" name="budget" required>
+          <label for="clientBudget">Project Budget</label>
+          <select id="clientBudget" name="budget">
             <option value="">Select your budget</option>
-            <option>Below $100</option>
-            <option>$100 – $250</option>
-            <option>$250 – $500</option>
-            <option>$500 – $1,000</option>
+            <option>Under $100</option>
+            <option>$100 - $250</option>
+            <option>$250 - $500</option>
+            <option>$500 - $1,000</option>
             <option>$1,000+</option>
-            <option>Not decided yet</option>
+            <option>Need a quotation</option>
           </select>
         </div>
 
         <div class="form-group">
-          <label for="projectDetails">Project Details *</label>
-          <textarea
-            id="projectDetails"
-            name="details"
-            rows="5"
-            placeholder="Tell us about your website idea and requirements..."
-            required
-            maxlength="2000"></textarea>
+          <label for="projectDetails">Tell Us About Your Project *</label>
+          <textarea id="projectDetails" name="details"
+            rows="5" placeholder="Describe your website requirements..."
+            required></textarea>
         </div>
 
-        <button type="submit" class="btn btn-primary submit-btn">
+        <button type="submit" class="btn btn-primary form-submit">
           Send Project Enquiry →
         </button>
 
         <p class="form-note">
-          Your email application will open with your enquiry
-          prepared for sending. Please review and send it.
+          Your email application will open with your enquiry details.
+          Please send the email to complete your enquiry.
         </p>
+
+        <p id="formMessage" class="form-message" aria-live="polite"></p>
 
       </form>
 
@@ -1606,45 +1275,34 @@ header{
   </div>
 </section>
 
+</main>
 
-<!-- 10. TRUSTWORTHY FOOTER -->
+<!-- 10. PROFESSIONAL FOOTER -->
 
 <footer class="footer">
   <div class="container">
 
     <div class="footer-grid">
 
-      <div class="footer-brand">
-        <a href="#home" class="logo">
-          NEXORA<span>.</span>
-        </a>
-
+      <div class="footer-about">
+        <a href="#home" class="logo">NEXORA<span>.</span></a>
         <p>
           Turning ideas into powerful websites.
-          We create modern digital experiences for businesses
-          and entrepreneurs worldwide.
+          Modern digital experiences for businesses around the world.
         </p>
-
-        <a href="mailto:nexorawebstudiooo@gmail.com"
-           class="footer-email">
-          nexorawebstudiooo@gmail.com
-        </a>
       </div>
 
-
       <div class="footer-column">
-        <h4>Quick Links</h4>
+        <h3>Quick Links</h3>
         <a href="#home">Home</a>
         <a href="#about">About Us</a>
         <a href="#services">Services</a>
         <a href="#portfolio">Portfolio</a>
         <a href="#pricing">Pricing</a>
-        <a href="#contact">Contact</a>
       </div>
 
-
       <div class="footer-column">
-        <h4>Our Services</h4>
+        <h3>Our Services</h3>
         <a href="#services">Business Websites</a>
         <a href="#services">E-Commerce Websites</a>
         <a href="#services">Landing Pages</a>
@@ -1652,55 +1310,38 @@ header{
         <a href="#services">Maintenance</a>
       </div>
 
-
       <div class="footer-column">
-        <h4>Get In Touch</h4>
-
+        <h3>Contact Us</h3>
         <a href="mailto:nexorawebstudiooo@gmail.com">
-          Email Us
+          Business Email
         </a>
-
         <a href="https://wa.me/919108868022"
            target="_blank" rel="noopener noreferrer">
           WhatsApp
         </a>
-
-        <span>Worldwide Remote Services</span>
-
-        <a href="#contact" class="footer-cta">
-          Start a Project →
-        </a>
+        <a href="#contact">Start a Project</a>
       </div>
 
     </div>
 
     <div class="footer-bottom">
-      <p>
-        © <span id="currentYear"></span> NEXORA WEB STUDIO.
-        All Rights Reserved.
-      </p>
-
-      <a href="#home">Back to Top ↑</a>
+      <p>© <span id="currentYear"></span> NEXORA WEB STUDIO. All Rights Reserved.</p>
+      <p>Designed with care by NEXORA.</p>
     </div>
 
   </div>
 </footer>
 
+<!-- FLOATING WHATSAPP -->
 
-<!-- FLOATING WHATSAPP BUTTON -->
-
-<a
-  href="https://wa.me/919108868022"
-  class="whatsapp-float"
-  target="_blank"
-  rel="noopener noreferrer"
-  aria-label="Chat with NEXORA on WhatsApp">
-  <span>☏</span>
+<a class="whatsapp-float"
+   href="https://wa.me/919108868022?text=Hello%20NEXORA%20WEB%20STUDIO%2C%20I%20am%20interested%20in%20a%20website."
+   target="_blank" rel="noopener noreferrer"
+   aria-label="Contact NEXORA on WhatsApp">
+  <span>✆</span>
 </a>
 
-
 <style>
-
 /* CONTACT */
 
 .contact-grid{
@@ -1711,14 +1352,14 @@ header{
 }
 
 .contact-info{
-  padding:20px 0;
+  padding:20px 5px;
 }
 
 .contact-info h3{
   font-family:'Space Grotesk',sans-serif;
-  font-size:29px;
+  font-size:28px;
   line-height:1.25;
-  margin-bottom:18px;
+  margin-bottom:17px;
 }
 
 .contact-info>p{
@@ -1730,69 +1371,56 @@ header{
   display:flex;
   align-items:center;
   gap:15px;
-  margin-bottom:22px;
+  padding:17px 0;
+  border-bottom:1px solid var(--border);
 }
 
-.contact-icon{
-  width:45px;
-  height:45px;
-  flex-shrink:0;
+.contact-item>span{
+  width:44px;
+  height:44px;
   display:grid;
   place-items:center;
-  border-radius:12px;
   background:rgba(119,103,255,.14);
-  color:var(--secondary);
-  font-size:21px;
+  border-radius:10px;
+  font-size:20px;
+}
+
+.contact-item div{
+  display:flex;
+  flex-direction:column;
 }
 
 .contact-item small{
-  display:block;
   color:var(--muted);
   font-size:12px;
 }
 
-.contact-item a,
-.contact-item strong{
+.contact-item a,.contact-item strong{
   color:white;
   font-size:14px;
   overflow-wrap:anywhere;
 }
 
-.contact-highlight{
-  margin-top:32px;
-  padding:22px;
-  border:1px solid var(--border);
-  border-radius:14px;
-  background:var(--surface);
-}
-
-.contact-highlight strong{
-  font-size:16px;
-}
-
-.contact-highlight p{
-  color:var(--muted);
-  font-size:13px;
-  margin:7px 0 16px;
-}
-
 .contact-form{
+  background:linear-gradient(145deg,#131a32,#0d1326);
+  border:1px solid var(--border);
+  border-radius:17px;
   padding:30px;
 }
 
 .form-row{
   display:grid;
   grid-template-columns:1fr 1fr;
-  gap:16px;
+  gap:15px;
 }
 
 .form-group{
-  margin-bottom:18px;
+  margin-bottom:19px;
 }
 
 .form-group label{
   display:block;
-  color:#e5e9fa;
+  color:#e4e8f7;
   font-size:13px;
   font-weight:700;
   margin-bottom:8px;
@@ -1802,26 +1430,19 @@ header{
 .form-group select,
 .form-group textarea{
   width:100%;
-  background:#0b1123;
+  padding:13px 14px;
+  color:white;
+  background:#090f20;
   border:1px solid var(--border);
   border-radius:8px;
-  color:white;
-  padding:13px 14px;
   outline:none;
   font-size:14px;
-  transition:.3s;
 }
 
 .form-group input:focus,
 .form-group select:focus,
 .form-group textarea:focus{
   border-color:var(--primary);
-  box-shadow:0 0 0 3px rgba(119,103,255,.12);
-}
-
-.form-group input::placeholder,
-.form-group textarea::placeholder{
-  color:#78839f;
 }
 
 .form-group select option{
@@ -1834,18 +1455,22 @@ header{
   min-height:120px;
 }
 
-.submit-btn{
+.form-submit{
   width:100%;
   border:0;
 }
 
 .form-note{
-  color:#8792b0;
+  color:#8994b1;
   font-size:11px;
-  text-align:center;
-  margin-top:14px;
+  margin-top:13px;
 }
 
+.form-message{
+  color:var(--secondary);
+  font-size:13px;
+  margin-top:12px;
+}
 
 /* FOOTER */
 
@@ -1859,87 +1484,63 @@ header{
   display:grid;
   grid-template-columns:1.5fr 1fr 1fr 1fr;
   gap:35px;
-  padding-bottom:45px;
+  padding-bottom:40px;
 }
 
-.footer-brand p{
+.footer-about p{
   color:var(--muted);
-  font-size:13px;
-  margin:18px 0;
-  max-width:300px;
-}
-
-.footer-email{
-  color:var(--secondary);
-  font-size:13px;
-  overflow-wrap:anywhere;
+  font-size:14px;
+  max-width:280px;
+  margin-top:17px;
 }
 
 .footer-column{
   display:flex;
   flex-direction:column;
-  align-items:flex-start;
-  gap:12px;
+  gap:11px;
 }
 
-.footer-column h4{
+.footer-column h3{
   font-family:'Space Grotesk',sans-serif;
   font-size:16px;
   margin-bottom:8px;
 }
 
-.footer-column a,
-.footer-column span{
+.footer-column a{
   color:var(--muted);
   font-size:13px;
-  transition:.3s;
 }
 
 .footer-column a:hover{
   color:var(--secondary);
 }
 
-.footer-column .footer-cta{
-  color:var(--secondary);
-  font-weight:700;
-}
-
 .footer-bottom{
-  padding-top:22px;
-  border-top:1px solid var(--border);
   display:flex;
   justify-content:space-between;
-  align-items:center;
   gap:15px;
-}
-
-.footer-bottom p,
-.footer-bottom a{
-  color:#8792b0;
+  flex-wrap:wrap;
+  border-top:1px solid var(--border);
+  padding-top:20px;
+  color:#8791aa;
   font-size:12px;
 }
 
-.footer-bottom a:hover{
-  color:white;
-}
-
-
-/* FLOATING WHATSAPP */
+/* WHATSAPP */
 
 .whatsapp-float{
   position:fixed;
-  bottom:24px;
   right:22px;
-  z-index:999;
-  width:55px;
-  height:55px;
+  bottom:22px;
+  width:57px;
+  height:57px;
+  border-radius:50%;
+  background:#20c76a;
+  color:white;
   display:grid;
   place-items:center;
-  border-radius:50%;
-  background:#20c96b;
-  color:white;
-  font-size:29px;
-  box-shadow:0 8px 25px rgba(0,0,0,.3);
+  z-index:999;
+  box-shadow:0 7px 25px rgba(32,199,106,.3);
   transition:.3s;
 }
 
@@ -1947,36 +1548,24 @@ header{
   transform:translateY(-5px) scale(1.05);
 }
 
-
-/* SCROLL ANIMATION */
-
-.reveal{
-  opacity:0;
-  transform:translateY(25px);
-  transition:opacity .7s ease,transform .7s ease;
+.whatsapp-float span{
+  font-size:32px;
+  font-weight:800;
 }
 
-.reveal.visible{
-  opacity:1;
-  transform:translateY(0);
-}
-
-
-/* RESPONSIVE */
-
-@media(max-width:900px){
-  .contact-grid{
-    grid-template-columns:1fr;
-  }
-
+@media(max-width:850px){
   .footer-grid{
     grid-template-columns:repeat(2,1fr);
+  }
+
+  .contact-grid{
+    grid-template-columns:1fr;
   }
 }
 
 @media(max-width:600px){
   .contact-form{
-    padding:20px;
+    padding:22px 17px;
   }
 
   .form-row{
@@ -1986,64 +1575,29 @@ header{
 
   .footer-grid{
     grid-template-columns:1fr 1fr;
-    gap:30px 20px;
+    gap:28px 18px;
   }
 
-  .footer-brand{
+  .footer-about{
     grid-column:1/-1;
   }
 
   .footer-bottom{
     flex-direction:column;
-    text-align:center;
-  }
-
-  .whatsapp-float{
-    width:50px;
-    height:50px;
-    bottom:17px;
-    right:15px;
   }
 }
-
-@media(max-width:360px){
-  .footer-grid{
-    grid-template-columns:1fr;
-  }
-
-  .footer-brand{
-    grid-column:auto;
-  }
-}
-
-@media(prefers-reduced-motion:reduce){
-  html{
-    scroll-behavior:auto;
-  }
-
-  *,
-  *::before,
-  *::after{
-    animation-duration:.01ms!important;
-    transition-duration:.01ms!important;
-  }
-}
-
 </style>
 
-
-<!-- JAVASCRIPT -->
-
 <script>
-
-// MOBILE MENU
+/* MOBILE NAVIGATION */
 
 const menuToggle = document.getElementById("menuToggle");
 const navLinks = document.getElementById("navLinks");
 
 menuToggle.addEventListener("click", function(){
-  const isOpen = navLinks.classList.toggle("active");
+  navLinks.classList.toggle("active");
 
+  const isOpen = navLinks.classList.contains("active");
   menuToggle.setAttribute("aria-expanded", isOpen);
   menuToggle.textContent = isOpen ? "✕" : "☰";
 });
@@ -2056,94 +1610,79 @@ document.querySelectorAll(".nav-links a").forEach(function(link){
   });
 });
 
+/* CONTACT FORM - EMAIL */
 
-// CURRENT YEAR
+const contactForm = document.getElementById("contactForm");
 
-document.getElementById("currentYear").textContent =
-  new Date().getFullYear();
-
-
-// CONTACT FORM
-
-const projectForm = document.getElementById("projectForm");
-
-projectForm.addEventListener("submit", function(event){
-
+contactForm.addEventListener("submit", function(event){
   event.preventDefault();
 
-  if(!projectForm.reportValidity()){
+  if(!contactForm.reportValidity()){
     return;
   }
 
   const name = document.getElementById("clientName").value.trim();
   const email = document.getElementById("clientEmail").value.trim();
   const country = document.getElementById("clientCountry").value.trim();
-  const websiteType = document.getElementById("websiteType").value;
-  const budget = document.getElementById("projectBudget").value;
+  const website = document.getElementById("websiteType").value;
+  const budget = document.getElementById("clientBudget").value;
   const details = document.getElementById("projectDetails").value.trim();
 
   const subject = encodeURIComponent(
-    "New Website Project Enquiry - " + name
+    "New Website Enquiry - " + name
   );
 
   const body = encodeURIComponent(
-    "NEW PROJECT ENQUIRY\n\n" +
+    "New Project Enquiry\n\n" +
     "Name: " + name + "\n" +
     "Email: " + email + "\n" +
     "Country: " + country + "\n" +
-    "Website Type: " + websiteType + "\n" +
+    "Website Type: " + website + "\n" +
     "Budget: " + budget + "\n\n" +
     "Project Details:\n" + details
   );
 
-  const emailLink =
-    "mailto:nexorawebstudiooo@gmail.com?subject=" +
-    subject + "&body=" + body;
+  const mailto =
+    "mailto:nexorawebstudiooo@gmail.com" +
+    "?subject=" + subject +
+    "&body=" + body;
 
-  window.location.href = emailLink;
+  document.getElementById("formMessage").textContent =
+    "Your email app is opening. Please send the email to complete your enquiry.";
 
+  window.location.href = mailto;
 });
 
+/* CURRENT YEAR */
 
-// SCROLL REVEAL
+document.getElementById("currentYear").textContent =
+  new Date().getFullYear();
+
+/* SMOOTH REVEAL ANIMATION */
 
 const revealElements = document.querySelectorAll(
-  ".section-heading, .card, .about-grid, .contact-info"
+  ".card, .section-heading, .about-content, .about-visual, .contact-info, .contact-form"
 );
 
 revealElements.forEach(function(element){
-  element.classList.add("reveal");
+  element.style.opacity = "0";
+  element.style.transform = "translateY(20px)";
+  element.style.transition = "opacity .7s ease, transform .7s ease";
 });
 
-if("IntersectionObserver" in window){
-
-  const revealObserver = new IntersectionObserver(function(entries){
-
-    entries.forEach(function(entry){
-
-      if(entry.isIntersecting){
-        entry.target.classList.add("visible");
-        revealObserver.unobserve(entry.target);
-      }
-
-    });
-
-  }, {
-    threshold:0.12
+const revealObserver = new IntersectionObserver(function(entries){
+  entries.forEach(function(entry){
+    if(entry.isIntersecting){
+      entry.target.style.opacity = "1";
+      entry.target.style.transform = "translateY(0)";
+      revealObserver.unobserve(entry.target);
+    }
   });
+},{threshold:0.12});
 
-  revealElements.forEach(function(element){
-    revealObserver.observe(element);
-  });
-
-}else{
-
-  revealElements.forEach(function(element){
-    element.classList.add("visible");
-  });
-
-}
-
+revealElements.forEach(function(element){
+  revealObserver.observe(element);
+});
 </script>
 
 </body>
